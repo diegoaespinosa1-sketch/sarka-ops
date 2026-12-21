@@ -59,7 +59,7 @@ Before going live, update these placeholders:
 | **Testimonials**           | `js/main.js` → `testimonials` array | Replace with real client quotes when available |
 | **Insights articles**      | `#insights` section               | Either link to a real blog or Medium/Substack |
 | **Images**                 | `assets/`                         | Replace generated images with real photography |
-| **Availability note**      | About section                     | Update "Available for select engagements 2026" |
+| **Availability note**      | About section                     | Update "Available for select engagements 2027" |
 
 ---
 
@@ -199,4 +199,4 @@ Netlify will automatically provision HTTPS (SSL certificate).
 
 Built with care for a sharp operator who knows how to turn complexity into calm, repeatable systems.
 
-*Last updated: 2026*
+*Last updated: 2026-12-21 (2027 year-roll)*
