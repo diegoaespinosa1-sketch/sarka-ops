@@ -13,3 +13,6 @@ Sarka-Ops-Website-CMO-Update-*.docx
 
 # OS files
 Thumbs.db
+
+# Local Netlify folder
+.netlify

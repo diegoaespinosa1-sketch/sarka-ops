@@ -48,45 +48,32 @@ python3 -m http.server 8080
 
 ## ✏️ Customization Checklist
 
-Before going live, update these placeholders:
+## Live checklist (2027)
 
-| Item                        | Location                          | Notes |
-|----------------------------|-----------------------------------|-------|
-| **Calendly embed**         | Booking modal in `index.html`     | Replace the dashed placeholder box with your actual Calendly widget |
-| **Email address**          | sarka@sarka-ops.com (public)      | Functional "Email Sarka directly" buttons + visible in contact section use mailto to the new address |
-| **Phone number**           | Navbar + Contact + Footer         | `0478 794 176` |
-| **LinkedIn URL**           | Footer                            | Update the `https://www.linkedin.com` link |
-| **Testimonials**           | `js/main.js` → `testimonials` array | Replace with real client quotes when available |
-| **Insights articles**      | `#insights` section               | Either link to a real blog or Medium/Substack |
-| **Images**                 | `assets/`                         | Replace generated images with real photography |
-| **Availability note**      | About section                     | Update "Available for select engagements 2027" |
+| Item | Status |
+|------|--------|
+| Domain | https://sarka-ops.com (Netlify project `sarka-ops`) |
+| Stripe checkout | `/book/` → hosted Checkout; secret via Netlify `APIKEY` (prefer rename to `STRIPE_SECRET_KEY`) |
+| Terms | No Refund Policy; AI / cyber / IP sections |
+| Availability | “Available for select engagements **2027**” |
+| Testimonials | `js/main.js` → `testimonials` array (update with approved client quotes only) |
+| Francie In the Room | Live asset: `assets/francie-events-v6.jpg` |
+| Audit | `artifacts/2026-12-21-site-audit-2027.md` |
+
+**Do not** paste Stripe secrets into chat or the repo.
 
 ---
 
-## 🌐 Deployment
+## Deployment
 
-### Vercel (Recommended — fastest)
+**Production path:** GitHub `diegoaespinosa1-sketch/sarka-ops` → Netlify continuous deploy, or:
 
-1. Install Vercel CLI: `npm i -g vercel`
-2. From the project folder run:
-   ```bash
-   vercel
-   ```
-3. Follow prompts. Done.
+```bash
+cd ~/Sites/sarka-consulting
+npx netlify-cli deploy --prod --build
+```
 
-Or connect the repo directly in the Vercel dashboard.
-
-### Netlify (Drag & drop)
-
-1. Go to [netlify.com/drop](https://app.netlify.com/drop)
-2. Drag the entire `sarka-consulting` folder onto the page.
-3. Your site is live instantly.
-
-### GitHub Pages
-
-1. Push this folder to a GitHub repo (e.g. `sarka-consulting`)
-2. Go to **Settings → Pages**
-3. Set source to `main` branch / root
+Stop and ask before any production deploy if Diego has not approved.
 4. Site will be available at `https://<username>.github.io/sarka-consulting`
 
 ---

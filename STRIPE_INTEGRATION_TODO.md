@@ -49,7 +49,8 @@ These parameters were configured from Checkout Studio Field Intents.
 
 | Variable | Value |
 |----------|--------|
-| `STRIPE_SECRET_KEY` | `sk_test_…` or `sk_live_…` |
+| `STRIPE_SECRET_KEY` | `sk_test_…` / `sk_live_…` / `rk_…` (preferred name) |
+| `APIKEY` | Legacy alias still accepted by functions — rename to `STRIPE_SECRET_KEY` in Netlify when convenient |
 | `STRIPE_PUBLISHABLE_KEY` | `pk_test_…` or `pk_live_…` |
 
 Keys: https://dashboard.stripe.com/apikeys  
