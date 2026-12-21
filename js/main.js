@@ -116,6 +116,72 @@ function initScrollAnimations() {
 
 // Testimonials data & carousel/grid
 const testimonials = [
+    // Pre-opening Victoria apartment hotel (brand withheld until open — 31 Dec)
+    {
+        quote: "Šárka has been amazing to work with. She has a deep understanding of hotel operations and housekeeping, and she always goes above and beyond. She's supportive, reliable, and someone I truly appreciate having on the team.",
+        name: "Elena",
+        role: "Housekeeping Manager",
+        company: "Victoria apartment hotel (pre-opening)",
+        photo: "assets/testimonials/elena-housekeeping.jpg",
+        photoCaption: "Thank-you note — housekeeping leadership, pre-opening project"
+    },
+    {
+        quote: "Šárka is a hardworking and dedicated team member who always goes the extra mile. Her positive attitude and commitment make a real difference every day.",
+        name: "Steve",
+        role: "Maintenance Manager",
+        company: "Victoria apartment hotel (pre-opening)",
+        photo: "assets/testimonials/steve-maintenance.jpg",
+        photoCaption: "Thank-you note — maintenance leadership, pre-opening project"
+    },
+    {
+        quote: "Thank you for all of your hard work. Your dedication to this project has been outstanding. You are always so positive, organised and a pleasure to work with. You have been a huge asset to this project. Thank you for everything!",
+        name: "Jillian",
+        role: "Project team",
+        company: "Victoria apartment hotel (pre-opening)",
+        photo: "assets/testimonials/jillian-thankyou.jpg",
+        photoCaption: "Handwritten thank-you — pre-opening project"
+    },
+    {
+        quote: "Thank you for your hard work and dedication towards the project. You have been a pleasure to work with. Your attention to detail and eagerness to learn is amazing. Look forward to working with you again!",
+        name: "Stephanie",
+        role: "Project team",
+        company: "Victoria apartment hotel (pre-opening)",
+        photo: "assets/testimonials/stephanie-thankyou.jpg",
+        photoCaption: "Handwritten thank-you — pre-opening project"
+    },
+    {
+        quote: "Thank you for all of your hard work and dedication towards the project. You have been a pleasure to work with. Your attention to detail and eagerness to learn is amazing. Look forward to working with you again!",
+        name: "Josh",
+        role: "Project team",
+        company: "Victoria apartment hotel (pre-opening)",
+        photo: "assets/testimonials/josh-thankyou.jpg",
+        photoCaption: "Handwritten thank-you — pre-opening project"
+    },
+    {
+        quote: "Thank you for your hard work and dedication towards the project. You have been a pleasure to work with. Your attention to detail and eagerness to learn is amazing. Look forward to working with you again!",
+        name: "Thalia",
+        role: "Project team",
+        company: "Victoria apartment hotel (pre-opening)",
+        photo: "assets/testimonials/thalia-thankyou.jpg",
+        photoCaption: "Handwritten thank-you — pre-opening project"
+    },
+    {
+        quote: "Thank you for your hard work and dedication towards the project. You have been a pleasure to work with. Your attention to detail and eagerness to learn is amazing. Look forward to working with you again!",
+        name: "Chloe",
+        role: "Project team",
+        company: "Victoria apartment hotel (pre-opening)",
+        photo: "assets/testimonials/chloe-thankyou.jpg",
+        photoCaption: "Handwritten thank-you — pre-opening project"
+    },
+    {
+        quote: "Thank you for your hard work and dedication towards the project. You have been a pleasure to work with. Your attention to detail and eagerness to learn is amazing. Look forward to working with you again!",
+        name: "Justin",
+        role: "Project team",
+        company: "Victoria apartment hotel (pre-opening)",
+        photo: "assets/testimonials/justin-thankyou.jpg",
+        photoCaption: "Handwritten thank-you — pre-opening project"
+    },
+    // Legacy clients
     {
         quote: "Working with Sarka has been incredible. It hasn’t always been easy, but we can clearly see the results in how much we’ve improved our services.",
         name: "Mia Kenway",
@@ -566,7 +632,7 @@ const translations = {
         "engagements.step4_desc": "90-day review, KPI dashboards, and a handover package so your team owns the improvements long-term. Optional monthly retainer available.",
         "feedback.label": "REAL FEEDBACK",
         "feedback.title": "What leaders say about working together",
-        "feedback.desc": "Direct quotes from owners and operators after completing the work — not celebrity rooms.",
+        "feedback.desc": "Direct notes from operators and project teams — including a Victoria apartment-hotel pre-opening — not celebrity rooms.",
         "insights.label": "THOUGHT LEADERSHIP",
         "insights.title": "Latest insights",
         "insights.see_all": "See all insights →",
