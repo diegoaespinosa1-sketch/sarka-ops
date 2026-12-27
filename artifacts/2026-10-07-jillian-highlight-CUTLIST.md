@@ -5,7 +5,7 @@ Output: `/tmp/sarka-video/comeback-jillian-highlight.mp4`
 
 ## Honest fit note
 This episode is a **fitness / postpartum / mental-health interview**, not Exit-Ready ops content.
-What it *does* buy on the site is **In the Room access** — Sarka in conversation with Jillian Michaels (same job as Francie / JT Foxx cards: who she’s in the room with).
+What it *does* buy on the site is **In the Room access** — Sarka in conversation with Jillian Michaels (same job as the Francie / key collaborator cards: who she’s in the room with).
 
 ## Kept clips (~87s)
 

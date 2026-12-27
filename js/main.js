@@ -640,22 +640,22 @@ const translations = {
         "insights.cat.cx": "CUSTOMER EXPERIENCE",
         "insights.cat.leadership": "LEADERSHIP",
         roomTitles: [
-            "With JT Foxx — global entrepreneur & mastermind leader",
-            "With JT Foxx and billionaire entrepreneur John Catsimatis in New York",
-            "With Tim Gannon and JT Foxx",
+            "With a global entrepreneur & mastermind leader",
+            "With billionaire entrepreneur John Catsimatis in New York",
+            "With Tim Gannon",
             "With Reggie Batts — collaborating on consultancy & events",
             "With Joe Foster, Co-Founder of Reebok",
             "Alongside Tom Brady in Melbourne",
-            "With Francie, CEO of JT Foxx companies and brands"
+            "With Francie, CEO of a group of companies and brands"
         ],
         roomStories: [
-            `<p>JT Foxx is one of the most recognised global entrepreneurs and mastermind leaders of our time — building platforms that connect serious business owners, raise capital, and scale companies to seven and eight figures.</p><p>We work in the same high-level rooms and continue to collaborate. His positioning, network, and execution set a standard for what serious entrepreneurship looks like — and that standard directly shapes how I support ambitious service business owners.</p><p>More joint work is ahead.</p>`,
-            `<p>John Catsimatis is a self-made billionaire who has built and scaled multiple significant enterprises across industries, creating substantial wealth and long-term value through disciplined execution and strategic vision.</p><p>Alongside him stands his wife, who has been an integral part of that journey. Together they represent a powerful example of sustained business success at the highest level — in rooms that also include leaders like JT Foxx.</p><p>Being in this room provided direct proximity to the mindset and track record of individuals who have repeatedly delivered exceptional, result-driven outcomes over decades.</p>`,
-            `<p>Tim Gannon is the co-founder of Outback Steakhouse, one of the most iconic and successful casual dining restaurant chains in the world. He helped scale the concept from a single restaurant into a global empire with hundreds of locations.</p><p>Being in the room with Tim Gannon alongside JT Foxx offered direct access to the mindset and strategies behind building enduring, scalable service businesses that deliver exceptional results year after year.</p>`,
+            `<p>He is one of the most recognised global entrepreneurs and mastermind leaders of our time — building platforms that connect serious business owners, raise capital, and scale companies to seven and eight figures.</p><p>We work in the same high-level rooms and continue to collaborate. His positioning, network, and execution set a standard for what serious entrepreneurship looks like — and that standard directly shapes how I support ambitious service business owners.</p><p>More joint work is ahead.</p>`,
+            `<p>John Catsimatis is a self-made billionaire who has built and scaled multiple significant enterprises across industries, creating substantial wealth and long-term value through disciplined execution and strategic vision.</p><p>Alongside him stands his wife, who has been an integral part of that journey. Together they represent a powerful example of sustained business success at the highest level — in rooms that also include other leading entrepreneurs.</p><p>Being in this room provided direct proximity to the mindset and track record of individuals who have repeatedly delivered exceptional, result-driven outcomes over decades.</p>`,
+            `<p>Tim Gannon is the co-founder of Outback Steakhouse, one of the most iconic and successful casual dining restaurant chains in the world. He helped scale the concept from a single restaurant into a global empire with hundreds of locations.</p><p>Being in the room with Tim Gannon offered direct access to the mindset and strategies behind building enduring, scalable service businesses that deliver exceptional results year after year.</p>`,
             `<p>Reggie Batts is a high-level collaborator I work with as a peer on consultancy and events.</p><p>I support Reggie with consultancy and event work — and he has been openly grateful for that contribution. We operate as equals: building rooms, creating value, and delivering real outcomes for serious people in business.</p><p>That kind of peer collaboration is the standard I bring to every engagement.</p>`,
             `<p>Joe Foster co-founded Reebok and scaled it from a small British company into one of the world’s leading global athletic brands, competing directly with Nike and Adidas on an international stage.</p><p>The brand reached billions in revenue, became a cultural icon, and was eventually acquired in a multi-billion-dollar transaction.</p><p>Sitting with the man who helped build that level of global commercial success provides rare perspective on what it takes to create enduring, large-scale businesses.</p>`,
             `<p>Tom Brady is the most decorated quarterback in NFL history, with a record 7 Super Bowl championships — the highest achievement in American team sports.</p><p>Beyond athletics, he built a multi-hundred-million-dollar personal brand and business empire, including the TB12 wellness platform and strategic investments in major companies.</p><p>Proximity to someone who has consistently delivered world-class results across two decades at the absolute highest level offers powerful insight into sustained high performance and brand building at scale.</p>`,
-            `<p>Francie is CEO of JT Foxx’s companies and brands — she runs that ecosystem.</p><p>We work in those rooms together: owners, operators, and the standard JT Foxx businesses are held to.</p><p>That is the level I take into Exit-Ready work with service-business owners.</p>`
+            `<p>Francie is CEO of a group of companies and brands — she runs that ecosystem.</p><p>We work in those rooms together: owners, operators, and the standard those businesses are held to.</p><p>That is the level I take into Exit-Ready work with service-business owners.</p>`
         ],
         readStory: "Read story →",
         moreMoments: "More moments from high-authority rooms available upon request.",
@@ -681,7 +681,7 @@ const translations = {
         "hero.point2": "Sistemas en los que confían los compradores en la due diligence",
         "hero.point3": "Verdades difíciles, ejecución clara en 90 días",
         "hero.portrait_sub": "Operaciones preparadas para la salida · Negocios de servicios",
-        "hero.strip_link": "JT Foxx · Tim Gannon · Joe Foster · más",
+        "hero.strip_link": "Tim Gannon · Joe Foster · más",
         "hero.trust": "Geelong, Australia • Trabajando con líderes de negocios de servicios en toda Australia",
 
         "inroom.label": "EN LA SALA",
@@ -728,22 +728,22 @@ const translations = {
         "booking.subtitle": "30 minutos • Gratis • Sin obligación",
         "service.learn_more": "Conocer más",
         roomTitles: [
-            "Con JT Foxx — emprendedor global y líder de masterminds",
-            "Con JT Foxx y el empresario multimillonario John Catsimatis en Nueva York",
-            "Con Tim Gannon y JT Foxx",
+            "Con un emprendedor global y líder de masterminds",
+            "Con el empresario multimillonario John Catsimatis en Nueva York",
+            "Con Tim Gannon",
             "Con Reggie Batts — colaboración en consultoría y eventos",
             "Con Joe Foster, cofundador de Reebok",
             "Junto a Tom Brady en Melbourne",
-            "Con Francie, CEO de las empresas y marcas de JT Foxx"
+            "Con Francie, CEO de un grupo de empresas y marcas"
         ],
         roomStories: [
-            `<p>JT Foxx es uno de los emprendedores globales y líderes de masterminds más reconocidos — construye plataformas donde dueños serios se conectan, levantan capital y escalan a siete y ocho cifras.</p><p>Trabajamos en las mismas salas de alto nivel y seguimos colaborando. Su posicionamiento, red y ejecución marcan el estándar de lo que es el emprendimiento serio — y ese estándar moldea cómo apoyo a dueños de negocios de servicios ambiciosos.</p><p>Hay más trabajo conjunto por delante.</p>`,
-            `<p>John Catsimatis es un multimillonario hecho a sí mismo que ha construido y escalado múltiples empresas significativas, creando riqueza y valor a largo plazo con ejecución disciplinada y visión estratégica.</p><p>Junto a él, su esposa ha sido parte integral de ese camino. Representan el éxito empresarial sostenido al más alto nivel — en salas que también incluyen a líderes como JT Foxx.</p><p>Estar en esa sala dio proximidad directa a la mentalidad de quienes entregan resultados excepcionales durante décadas.</p>`,
-            `<p>Tim Gannon es cofundador de Outback Steakhouse, una de las cadenas de restaurantes casuales más icónicas del mundo. Escalaron el concepto de un restaurante a un imperio global.</p><p>Estar en la sala con Tim Gannon junto a JT Foxx ofreció acceso directo a la mentalidad y estrategias detrás de negocios de servicios escalables y durables.</p>`,
+            `<p>Él es uno de los emprendedores globales y líderes de masterminds más reconocidos — construye plataformas donde dueños serios se conectan, levantan capital y escalan a siete y ocho cifras.</p><p>Trabajamos en las mismas salas de alto nivel y seguimos colaborando. Su posicionamiento, red y ejecución marcan el estándar de lo que es el emprendimiento serio — y ese estándar moldea cómo apoyo a dueños de negocios de servicios ambiciosos.</p><p>Hay más trabajo conjunto por delante.</p>`,
+            `<p>John Catsimatis es un multimillonario hecho a sí mismo que ha construido y escalado múltiples empresas significativas, creando riqueza y valor a largo plazo con ejecución disciplinada y visión estratégica.</p><p>Junto a él, su esposa ha sido parte integral de ese camino. Representan el éxito empresarial sostenido al más alto nivel — en salas que también incluyen a otros destacados emprendedores.</p><p>Estar en esa sala dio proximidad directa a la mentalidad de quienes entregan resultados excepcionales durante décadas.</p>`,
+            `<p>Tim Gannon es cofundador de Outback Steakhouse, una de las cadenas de restaurantes casuales más icónicas del mundo. Escalaron el concepto de un restaurante a un imperio global.</p><p>Estar en la sala con Tim Gannon ofreció acceso directo a la mentalidad y estrategias detrás de negocios de servicios escalables y durables.</p>`,
             `<p>Reggie Batts es un colaborador de alto nivel con quien trabajo como par en consultoría y eventos.</p><p>Apoyo a Reggie con consultoría y trabajo de eventos — y ha sido abiertamente agradecido por esa contribución. Operamos como iguales: creando salas, valor y resultados reales para personas serias en los negocios.</p><p>Ese tipo de colaboración entre pares es el estándar que llevo a cada engagement.</p>`,
             `<p>Joe Foster cofundó Reebok y la escaló desde una pequeña empresa británica hasta una de las marcas deportivas líderes a nivel mundial.</p><p>La marca alcanzó miles de millones en ingresos y fue adquirida en una transacción multimillonaria.</p><p>Sentarse con quien ayudó a construir ese éxito comercial global da una perspectiva rara sobre negocios de gran escala.</p>`,
             `<p>Tom Brady es el quarterback más condecorado en la historia de la NFL, con 7 Super Bowls.</p><p>Más allá del deporte, construyó un imperio de marca y negocios de cientos de millones de dólares.</p><p>La cercanía a alguien que entrega resultados de clase mundial durante décadas ofrece una visión poderosa del alto rendimiento sostenido.</p>`,
-            `<p>Francie es CEO de las empresas y marcas de JT Foxx — dirige ese ecosistema.</p><p>Trabajamos juntas en esas salas: dueños, operadores y el estándar de los negocios JT Foxx.</p><p>Ese es el nivel que llevo al trabajo Exit-Ready con dueños de negocios de servicios.</p>`
+            `<p>Francie es CEO de un grupo de empresas y marcas — dirige ese ecosistema.</p><p>Trabajamos juntas en esas salas: dueños, operadores y el estándar de esos negocios.</p><p>Ese es el nivel que llevo al trabajo Exit-Ready con dueños de negocios de servicios.</p>`
         ],
         readStory: "Leer historia →",
         moreMoments: "Más momentos de salas de alto nivel disponibles a solicitud.",
@@ -876,7 +876,7 @@ const translations = {
         "hero.point2": "Des systèmes que les acheteurs respectent en due diligence",
         "hero.point3": "Des vérités dures, une exécution claire en 90 jours",
         "hero.portrait_sub": "Opérations prêtes pour la sortie · Entreprises de services",
-        "hero.strip_link": "JT Foxx · Tim Gannon · Joe Foster · plus",
+        "hero.strip_link": "Tim Gannon · Joe Foster · plus",
         "hero.trust": "Geelong, Australie • Travail avec des dirigeants d'entreprises de services à travers l'Australie",
 
         "inroom.label": "DANS LA SALLE",
@@ -922,22 +922,22 @@ const translations = {
         "booking.subtitle": "30 minutes · 297 $ AUD · Crédité si nous avançons",
         "service.learn_more": "En savoir plus",
         roomTitles: [
-            "Avec JT Foxx — entrepreneur mondial et leader de masterminds",
-            "Avec JT Foxx et l'entrepreneur milliardaire John Catsimatis à New York",
-            "Avec Tim Gannon et JT Foxx",
+            "Avec un entrepreneur mondial et leader de masterminds",
+            "Avec l'entrepreneur milliardaire John Catsimatis à New York",
+            "Avec Tim Gannon",
             "Avec Reggie Batts — collaboration conseil et événements",
             "Avec Joe Foster, cofondateur de Reebok",
             "Aux côtés de Tom Brady à Melbourne",
-            "Avec Francie, CEO des entreprises et marques JT Foxx"
+            "Avec Francie, CEO d’un groupe d’entreprises et de marques"
         ],
         roomStories: [
-            `<p>JT Foxx est l'un des entrepreneurs mondiaux et leaders de masterminds les plus reconnus — il construit des plateformes où des propriétaires sérieux se connectent, lèvent des capitaux et passent à sept et huit chiffres.</p><p>Nous travaillons dans les mêmes salles de haut niveau et continuons de collaborer. Son positionnement, son réseau et son exécution fixent le standard de l'entrepreneuriat sérieux — et ce standard façonne la façon dont j'accompagne les propriétaires de services ambitieux.</p><p>D'autres collaborations sont à venir.</p>`,
-            `<p>John Catsimatis est un milliardaire autodidacte qui a construit et développé de multiples entreprises significatives, créant richesse et valeur à long terme par une exécution disciplinée et une vision stratégique.</p><p>À ses côtés, son épouse a fait partie intégrante de ce parcours. Ensemble, ils incarnent le succès durable au plus haut niveau — dans des salles où figurent aussi des leaders comme JT Foxx.</p><p>Être dans cette salle a donné une proximité directe avec la mentalité de ceux qui livrent des résultats exceptionnels sur des décennies.</p>`,
-            `<p>Tim Gannon est le cofondateur d'Outback Steakhouse, l'une des chaînes casual les plus iconiques au monde. Il a aidé à passer d'un restaurant à un empire mondial.</p><p>Être dans la salle avec Tim Gannon aux côtés de JT Foxx a offert un accès direct aux stratégies derrière des entreprises de services scalables et durables.</p>`,
+            `<p>Il est l'un des entrepreneurs mondiaux et leaders de masterminds les plus reconnus — il construit des plateformes où des propriétaires sérieux se connectent, lèvent des capitaux et passent à sept et huit chiffres.</p><p>Nous travaillons dans les mêmes salles de haut niveau et continuons de collaborer. Son positionnement, son réseau et son exécution fixent le standard de l'entrepreneuriat sérieux — et ce standard façonne la façon dont j'accompagne les propriétaires de services ambitieux.</p><p>D'autres collaborations sont à venir.</p>`,
+            `<p>John Catsimatis est un milliardaire autodidacte qui a construit et développé de multiples entreprises significatives, créant richesse et valeur à long terme par une exécution disciplinée et une vision stratégique.</p><p>À ses côtés, son épouse a fait partie intégrante de ce parcours. Ensemble, ils incarnent le succès durable au plus haut niveau — dans des salles où figurent aussi d’autres entrepreneurs de premier plan.</p><p>Être dans cette salle a donné une proximité directe avec la mentalité de ceux qui livrent des résultats exceptionnels sur des décennies.</p>`,
+            `<p>Tim Gannon est le cofondateur d'Outback Steakhouse, l'une des chaînes casual les plus iconiques au monde. Il a aidé à passer d'un restaurant à un empire mondial.</p><p>Être dans la salle avec Tim Gannon a offert un accès direct aux stratégies derrière des entreprises de services scalables et durables.</p>`,
             `<p>Reggie Batts est un collaborateur de haut niveau avec qui je travaille en pair sur le conseil et les événements.</p><p>Je soutiens Reggie en conseil et sur les événements — et il a exprimé sa reconnaissance pour cette contribution. Nous opérons en égaux : créer des salles, de la valeur et des résultats concrets pour des acteurs sérieux.</p><p>Ce type de collaboration entre pairs est le standard que j'apporte à chaque engagement.</p>`,
             `<p>Joe Foster a cofondé Reebok et l'a développée d'une petite entreprise britannique en l'une des principales marques sportives mondiales.</p><p>La marque a atteint des milliards de revenus et a été acquise dans une transaction multimilliardaire.</p><p>S'asseoir avec l'homme qui a aidé à construire ce succès commercial mondial offre une perspective rare sur les entreprises à grande échelle.</p>`,
             `<p>Tom Brady est le quarterback le plus décoré de l'histoire de la NFL, avec 7 Super Bowls.</p><p>Au-delà du sport, il a bâti un empire de marque et d'affaires de plusieurs centaines de millions de dollars.</p><p>La proximité d'une performance de classe mondiale sur deux décennies offre un aperçu puissant de la haute performance durable.</p>`,
-            `<p>Francie est CEO des entreprises et marques JT Foxx — elle dirige cet écosystème.</p><p>Nous travaillons dans ces salles : propriétaires, opérateurs, et le standard des affaires JT Foxx.</p><p>C’est le niveau que j’apporte au travail Exit-Ready avec les propriétaires d’entreprises de services.</p>`
+            `<p>Francie est CEO d’un groupe d’entreprises et de marques — elle dirige cet écosystème.</p><p>Nous travaillons dans ces salles : propriétaires, opérateurs, et le standard de ces entreprises.</p><p>C’est le niveau que j’apporte au travail Exit-Ready avec les propriétaires d’entreprises de services.</p>`
         ],
         readStory: "Lire l'histoire →",
         moreMoments: "D'autres moments de salles à haute autorité disponibles sur demande.",
@@ -1070,7 +1070,7 @@ const translations = {
         "hero.point2": "Systémy, kterým důvěřují kupující při due diligence",
         "hero.point3": "Tvrdé pravdy, jasná 90denní realizace",
         "hero.portrait_sub": "Operace připravené k odchodu · Servisní podniky",
-        "hero.strip_link": "JT Foxx · Tim Gannon · Joe Foster · více",
+        "hero.strip_link": "Tim Gannon · Joe Foster · více",
         "hero.trust": "Geelong, Austrálie • Spolupráce s lídry servisních podniků po celé Austrálii",
 
         "inroom.label": "V MÍSTNOSTI",
@@ -1222,7 +1222,7 @@ const translations = {
         "hero.point2": "Systémy, kterým důvěřují kupující při due diligence",
         "hero.point3": "Tvrdé pravdy, jasná 90denní realizace",
         "hero.portrait_sub": "Operace připravené k odchodu · Servisní podniky",
-        "hero.strip_link": "JT Foxx · Tim Gannon · Joe Foster · více",
+        "hero.strip_link": "Tim Gannon · Joe Foster · více",
         "hero.trust": "Geelong, Austrálie • Spolupráce s lídry servisních podniků po celé Austrálii",
         "inroom.label": "V MÍSTNOSTI",
         "inroom.title": "V místnosti s výjimečnými operátory",
@@ -1247,22 +1247,22 @@ const translations = {
         "service3.title": "Frakční CX a operační leadership",
         "service3.desc": "Zabudovaná seniorská podpora pro výkon teď a budování nezávislosti — dokud systémy neudrží provoz bez vás.",
         roomTitles: [
-            "S JT Foxxem — globální podnikatel a leader mastermindů",
-            "S JT Foxxem a miliardářem Johnem Catsimatisem v New Yorku",
-            "S Timem Gannonem a JT Foxxem",
+            "S globálním podnikatelem a leaderem mastermindů",
+            "S miliardářem Johnem Catsimatisem v New Yorku",
+            "S Timem Gannonem",
             "S Reggie Battsem — spolupráce na konzultacích a eventech",
             "S Joe Fosterem, spoluzakladatelem Reeboku",
             "Po boku Toma Bradyho v Melbourne",
-            "S Francií, CEO společností a značek JT Foxx"
+            "S Francií, CEO skupiny společností a značek"
         ],
         roomStories: [
-            `<p>JT Foxx je jedním z nejuznávanějších globálních podnikatelů a leaderů mastermindů — buduje platformy, kde se seriózní majitelé firem propojují, získávají kapitál a škálují na sedm a osm číslic.</p><p>Pracujeme ve stejných high-level místnostech a pokračujeme ve spolupráci. Jeho pozice, síť a exekuce nastavují standard seriózního podnikání — a ten standard formuje, jak podporuji ambiciózní majitele servisních firem.</p><p>Další společná práce je před námi.</p>`,
-            `<p>John Catsimatis je self-made miliardář, který vybudoval a rozšířil několik významných podniků a vytváří dlouhodobou hodnotu disciplinovanou exekucí a strategickou vizí.</p><p>Po jeho boku je manželka, integrální součást této cesty. Společně představují udržitelný úspěch na nejvyšší úrovni — v místnostech, kde jsou i lídři jako JT Foxx.</p><p>Být v této místnosti dalo přímou blízkost k myšlení lidí, kteří desetiletí dodávají výjimečné výsledky.</p>`,
-            `<p>Tim Gannon je spoluzakladatelem Outback Steakhouse, jedné z nejikoničtějších casual dining sítí na světě. Pomohl rozšířit koncept z jedné restaurace na globální impérium.</p><p>Být v místnosti s Timem Gannonem po boku JT Foxxe nabídlo přímý přístup ke strategiím škálovatelných servisních podniků.</p>`,
+            `<p>Je jedním z nejuznávanějších globálních podnikatelů a leaderů mastermindů — buduje platformy, kde se seriózní majitelé firem propojují, získávají kapitál a škálují na sedm a osm číslic.</p><p>Pracujeme ve stejných high-level místnostech a pokračujeme ve spolupráci. Jeho pozice, síť a exekuce nastavují standard seriózního podnikání — a ten standard formuje, jak podporuji ambiciózní majitele servisních firem.</p><p>Další společná práce je před námi.</p>`,
+            `<p>John Catsimatis je self-made miliardář, který vybudoval a rozšířil několik významných podniků a vytváří dlouhodobou hodnotu disciplinovanou exekucí a strategickou vizí.</p><p>Po jeho boku je manželka, integrální součást této cesty. Společně představují udržitelný úspěch na nejvyšší úrovni — v místnostech, kde jsou i další přední podnikatelé.</p><p>Být v této místnosti dalo přímou blízkost k myšlení lidí, kteří desetiletí dodávají výjimečné výsledky.</p>`,
+            `<p>Tim Gannon je spoluzakladatelem Outback Steakhouse, jedné z nejikoničtějších casual dining sítí na světě. Pomohl rozšířit koncept z jedné restaurace na globální impérium.</p><p>Být v místnosti s Timem Gannonem nabídlo přímý přístup ke strategiím škálovatelných servisních podniků.</p>`,
             `<p>Reggie Batts je high-level spolupracovník, se kterým pracuji jako peer na konzultacích a eventech.</p><p>Podporuji Reggieho konzultacemi a eventovou prací — a on za to otevřeně vyjádřil vděčnost. Fungujeme jako rovní: tvoříme místnosti, hodnotu a reálné výsledky pro seriózní lidi v byznysu.</p><p>Tento typ peer spolupráce je standard, který přináším do každé spolupráce.</p>`,
             `<p>Joe Foster spoluzaložil Reebok a rozšířil ji z malé britské firmy na jednu z předních globálních atletických značek.</p><p>Značka dosáhla miliard v příjmech a byla získána v multi-miliardové transakci.</p><p>Sedět s mužem, který pomohl vybudovat takový globální komerční úspěch, dává vzácnou perspektivu na velké byznysy.</p>`,
             `<p>Tom Brady je nejoceňovanější quarterback v historii NFL se 7 Super Bowly.</p><p>Mimo sport vybudoval brand a byznys impérium v hodnotě stovek milionů dolarů.</p><p>Blízkost k někomu, kdo dvě desetiletí dodává výsledky světové třídy, dává silný vhled do udržitelného high performance.</p>`,
-            `<p>Francie je CEO společností a značek JT Foxx — řídí ten ekosystém.</p><p>Pracujeme v těch místnostech: majitelé, operátoři a standard, který JT Foxx byznys drží.</p><p>To je úroveň, kterou přináším do Exit-Ready práce s majiteli servisních firem.</p>`
+            `<p>Francie je CEO skupiny společností a značek — řídí ten ekosystém.</p><p>Pracujeme v těch místnostech: majitelé, operátoři a standard, který tyto firmy drží.</p><p>To je úroveň, kterou přináším do Exit-Ready práce s majiteli servisních firem.</p>`
         ],
         readStory: "Přečíst příběh →",
         moreMoments: "Další momenty z místností s vysokou autoritou k dispozici na vyžádání.",
@@ -1367,29 +1367,29 @@ function openContactEmail(subject = '') {
 
 const roomStories = [
     {
-        title: "With JT Foxx — global entrepreneur & mastermind leader",
-        image: "assets/in-the-room-jt-foxx.jpg",
+        title: "With a global entrepreneur & mastermind leader",
+        image: "assets/in-the-room-key-collaborator.jpg",
         story: `
-            <p>JT Foxx is one of the most recognised global entrepreneurs and mastermind leaders of our time — building platforms that connect serious business owners, raise capital, and scale companies to seven and eight figures.</p>
+            <p>He is one of the most recognised global entrepreneurs and mastermind leaders of our time — building platforms that connect serious business owners, raise capital, and scale companies to seven and eight figures.</p>
             <p>We work in the same high-level rooms and continue to collaborate. His positioning, network, and execution set a standard for what serious entrepreneurship looks like — and that standard directly shapes how I support ambitious service business owners.</p>
             <p>More joint work is ahead.</p>
         `
     },
     {
-        title: "With JT Foxx and billionaire entrepreneur John Catsimatis in New York",
+        title: "With billionaire entrepreneur John Catsimatis in New York",
         image: "assets/in-the-room-ny.jpg",
         story: `
             <p>John Catsimatis is a self-made billionaire who has built and scaled multiple significant enterprises across industries, creating substantial wealth and long-term value through disciplined execution and strategic vision.</p>
-            <p>Alongside him stands his wife, who has been an integral part of that journey. Together they represent a powerful example of sustained business success at the highest level — in rooms that also include leaders like JT Foxx.</p>
+            <p>Alongside him stands his wife, who has been an integral part of that journey. Together they represent a powerful example of sustained business success at the highest level — in rooms that also include other leading entrepreneurs.</p>
             <p>Being in this room provided direct proximity to the mindset and track record of individuals who have repeatedly delivered exceptional, result-driven outcomes over decades.</p>
         `
     },
     {
-        title: "With Tim Gannon and JT Foxx",
+        title: "With Tim Gannon",
         image: "assets/in-the-room-tim-gannon.jpg",
         story: `
             <p>Tim Gannon is the co-founder of Outback Steakhouse, one of the most iconic and successful casual dining restaurant chains in the world. He helped scale the concept from a single restaurant into a global empire with hundreds of locations.</p>
-            <p>Being in the room with Tim Gannon alongside JT Foxx offered direct access to the mindset and strategies behind building enduring, scalable service businesses that deliver exceptional results year after year.</p>
+            <p>Being in the room with Tim Gannon offered direct access to the mindset and strategies behind building enduring, scalable service businesses that deliver exceptional results year after year.</p>
         `
     },
     {
@@ -1420,11 +1420,11 @@ const roomStories = [
         `
     },
     {
-        title: "With Francie, CEO of JT Foxx companies and brands",
+        title: "With Francie, CEO of a group of companies and brands",
         image: "assets/francie-events-v6.jpg?v=20261006c",
         story: `
-            <p>Francie is CEO of JT Foxx’s companies and brands — she runs that ecosystem.</p>
-            <p>We work in those rooms together: owners, operators, and the standard JT Foxx businesses are held to.</p>
+            <p>Francie is CEO of a group of companies and brands — she runs that ecosystem.</p>
+            <p>We work in those rooms together: owners, operators, and the standard those businesses are held to.</p>
             <p>That is the level I take into Exit-Ready work with service-business owners.</p>
         `
     }
