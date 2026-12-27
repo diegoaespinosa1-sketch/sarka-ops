@@ -258,13 +258,13 @@
                     <a href="#contact" class="nav-contact px-4 py-2.5 text-sm font-semibold transition-colors">
                         <span data-i18n="nav.contact">Contact</span>
                     </a>
-                    <button onclick="openBookingModal()"
+                    <a href="/book/" onclick="openBookingModal(); return false;"
                             class="px-5 py-2.5 bg-amber-400 hover:bg-amber-300 transition-all text-slate-950 text-sm font-semibold rounded-2xl flex items-center gap-x-2 shadow-sm">
                         <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2z" />
                         </svg>
                         <span data-i18n="nav.book_call">Book Consult — $297</span>
-                    </button>
+                    </a>
                 </div>
 
                 <!-- Mobile Menu Button -->
@@ -287,7 +287,7 @@
                 <a href="#in-the-room" class="py-1 text-slate-600 active:text-teal-800">In the Room</a>
                 <a href="#about" class="py-1 text-slate-600 active:text-teal-800">About</a>
                 <a href="#how" class="py-1 text-slate-600 active:text-teal-800">How I Work</a>
-                <a href="/insights/" class="py-1 text-slate-600 active:text-teal-800" data-i18n="nav.insights">Perspectivas</a>
+                <a href="/insights/" class="py-1 text-slate-600 active:text-teal-800" data-i18n="nav.insights">Insights</a>
                 <div class="py-1 flex items-center justify-between">
                     <span class="text-slate-500 text-xs">Language</span>
                     <select id="lang-select-mobile" class="text-sm border border-slate-300 rounded-xl px-2 py-1 bg-white">
@@ -299,8 +299,7 @@
                 </div>
                 <div class="pt-3 border-t flex flex-col gap-y-3">
                     <a href="#contact" class="py-2 text-center text-slate-700 font-semibold border border-slate-200 rounded-2xl">Get in touch</a>
-                    <button onclick="openBookingModal(); document.getElementById('mobile-menu').classList.add('hidden')"
-                            class="py-3 bg-amber-400 text-slate-950 font-semibold rounded-2xl">Book Consult — $297</button>
+                    <a href="/book/" onclick="document.getElementById('mobile-menu').classList.add('hidden')" class="py-3 bg-amber-400 text-slate-950 font-semibold rounded-2xl text-center">Book Consult — $297</a>
                 </div>
             </div>
         </div>
@@ -332,11 +331,11 @@
                     </p>
 
                     <div class="mt-9 flex flex-wrap items-center gap-3">
-                        <button onclick="openBookingModal()"
+                        <a href="/book/" onclick="openBookingModal(); return false;"
                                 class="inline-flex items-center justify-center gap-x-2 bg-amber-400 hover:bg-amber-300 active:bg-white transition-all text-slate-950 px-7 h-12 rounded-2xl text-sm font-semibold">
                             <span data-i18n="hero.cta_book">Book a Strategy Consult — $297</span>
                             <span aria-hidden="true">→</span>
-                        </button>
+                        </a>
 
                         <a href="/resources/7-exit-killers/"
                            class="inline-flex items-center justify-center gap-x-2 px-6 h-12 border border-white/15 hover:border-white/30 hover:bg-white/5 text-white text-sm font-medium rounded-2xl transition-all" data-i18n="hero.cta_checklist">
@@ -371,6 +370,7 @@
                         <div class="relative rounded-[1.75rem] border border-white/10 bg-white/[0.03] overflow-hidden shadow-2xl shadow-black/40">
                             <img src="assets/profile-sarka.jpg"
                                  alt="Sarka Espinosa"
+                                 width="1600" height="1200"
                                  class="w-full aspect-[4/5] object-cover">
                             <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent pt-20 pb-5 px-5">
                                 <p class="text-white font-semibold tracking-tight">Sarka Espinosa</p>
@@ -552,7 +552,7 @@
             <div class="lg:col-span-5">
                 <div class="relative">
                     <div class="aspect-[4/5] max-w-md rounded-3xl overflow-hidden bg-slate-200 shadow-xl ring-1 ring-slate-900/5 relative">
-                        <img src="assets/profile-sarka.jpg" alt="Šárka Espinosa" class="w-full h-full object-cover">
+                        <img src="assets/profile-sarka.jpg" alt="Šárka Espinosa" width="1600" height="1200" loading="lazy" class="w-full h-full object-cover">
                         
                         <!-- Name overlay -->
                         <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-slate-950/80 to-transparent p-6">
@@ -669,7 +669,7 @@
                         <span class="inline-block px-2.5 py-1 rounded-full bg-amber-500 text-white text-[9px] font-bold tracking-[1px] uppercase shadow-sm">Key Collaborator</span>
                     </div>
                     <div class="overflow-hidden aspect-[4/5] bg-slate-100">
-                        <img src="assets/in-the-room-key-collaborator.jpg" alt="Sarka with a global entrepreneur and mastermind leader" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500">
+                        <img src="assets/in-the-room-key-collaborator.jpg" width="1290" height="1600" loading="lazy" alt="Sarka with a global entrepreneur and mastermind leader" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500">
                     </div>
                     <div class="p-5">
                         <p class="room-card-title text-sm font-semibold text-slate-900">With a global entrepreneur &amp; mastermind leader</p>
@@ -681,7 +681,7 @@
                 <!-- Photo 2: NY with Catsimatis -->
                 <div onclick="showRoomStory(1)" class="group bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-md active:scale-[0.985] active:bg-slate-50 transition-all cursor-pointer touch-manipulation">
                     <div class="overflow-hidden aspect-[4/5] bg-slate-100">
-                        <img src="assets/in-the-room-ny.jpg" alt="Sarka with billionaire entrepreneur Catsimatis in New York" class="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-500">
+                        <img src="assets/in-the-room-ny.jpg" width="1600" height="1066" loading="lazy" alt="Sarka with billionaire entrepreneur Catsimatis in New York" class="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-500">
                     </div>
                     <div class="p-5 flex items-center justify-between gap-3">
                         <p class="room-card-title text-sm font-medium text-slate-800">With billionaire entrepreneur John Catsimatis in New York</p>
@@ -692,7 +692,7 @@
                 <!-- Photo 3: Tim Gannon -->
                 <div onclick="showRoomStory(2)" class="group bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all cursor-pointer">
                     <div class="overflow-hidden aspect-[4/5] bg-slate-100">
-                        <img src="assets/in-the-room-tim-gannon.jpg" alt="Sarka with Tim Gannon, Co-Founder of Outback Steakhouse" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500">
+                        <img src="assets/in-the-room-tim-gannon.jpg" width="768" height="1024" loading="lazy" alt="Sarka with Tim Gannon, Co-Founder of Outback Steakhouse" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500">
                     </div>
                     <div class="p-5 flex items-center justify-between gap-3">
                         <p class="room-card-title text-sm font-medium text-slate-800">With Tim Gannon</p>
@@ -703,7 +703,7 @@
                 <!-- Photo 4: Reggie Batts -->
                 <div onclick="showRoomStory(3)" class="group bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all cursor-pointer">
                     <div class="overflow-hidden aspect-[4/5] bg-slate-100">
-                        <img src="assets/reggie-batts-v2.jpg" alt="Sarka with Reggie Batts" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500">
+                        <img src="assets/reggie-batts-v2.jpg" width="1344" height="1792" loading="lazy" alt="Sarka with Reggie Batts" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500">
                     </div>
                     <div class="p-5 flex items-center justify-between gap-3">
                         <p class="room-card-title text-sm font-medium text-slate-800">With Reggie Batts — collaborating on consultancy &amp; events</p>
@@ -714,7 +714,7 @@
                 <!-- Photo 5: Joe Foster -->
                 <div onclick="showRoomStory(4)" class="group bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all cursor-pointer">
                     <div class="overflow-hidden aspect-[4/5] bg-slate-100">
-                        <img src="assets/in-the-room-joe-foster.jpg" alt="Sarka with Joe Foster, Co-Founder of Reebok" class="w-full h-full object-cover object-[center_25%] group-hover:scale-[1.02] transition-transform duration-500">
+                        <img src="assets/in-the-room-joe-foster.jpg" width="1600" height="1066" loading="lazy" alt="Sarka with Joe Foster, Co-Founder of Reebok" class="w-full h-full object-cover object-[center_25%] group-hover:scale-[1.02] transition-transform duration-500">
                     </div>
                     <div class="p-5 flex items-center justify-between gap-3">
                         <p class="room-card-title text-sm font-medium text-slate-800">With Joe Foster, Co-Founder of Reebok</p>
@@ -725,7 +725,7 @@
                 <!-- Photo 6: Tom Brady -->
                 <div onclick="showRoomStory(5)" class="group bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all cursor-pointer">
                     <div class="overflow-hidden aspect-[4/5] bg-slate-100">
-                        <img src="assets/tom-brady.jpg" alt="Sarka with Tom Brady in Melbourne" class="w-full h-full object-cover object-[center_20%] group-hover:scale-[1.02] transition-transform duration-500">
+                        <img src="assets/tom-brady.jpg" width="1600" height="1067" loading="lazy" alt="Sarka with Tom Brady in Melbourne" class="w-full h-full object-cover object-[center_20%] group-hover:scale-[1.02] transition-transform duration-500">
                     </div>
                     <div class="p-5 flex items-center justify-between gap-3">
                         <p class="room-card-title text-sm font-medium text-slate-800">Alongside Tom Brady in Melbourne</p>
@@ -736,7 +736,7 @@
                 <!-- Photo 7: Francie -->
                 <div onclick="showRoomStory(6)" class="group bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all cursor-pointer">
                     <div class="overflow-hidden aspect-[4/5] bg-slate-100">
-                        <img src="assets/francie-events-v6.jpg?v=20261006c" alt="Sarka with Francie, CEO of a group of companies and brands" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500">
+                        <img src="assets/francie-events-v6.jpg?v=20261006c" width="1200" height="1500" loading="lazy" alt="Sarka with Francie, CEO of a group of companies and brands" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500">
                     </div>
                     <div class="p-5 flex items-center justify-between gap-3">
                         <p class="room-card-title text-sm font-medium text-slate-800">With Francie, CEO of a group of companies and brands</p>
@@ -804,10 +804,10 @@
                 Let’s have a short strategy call. I’ll review your current situation and show you the biggest opportunities to build real independence and protect (or increase) value.
             </p>
 
-            <button onclick="openBookingModal()" 
+            <a href="/book/" onclick="openBookingModal(); return false;" 
                     class="mt-8 inline-flex items-center justify-center bg-amber-400 hover:bg-amber-300 active:bg-white text-black font-semibold px-10 py-4 rounded-2xl text-lg transition">
                 <span data-i18n="cta.final.book">Book Strategy Consult — $297</span> <span class="ml-2">→</span>
-            </button>
+            </a>
 
             <p class="mt-6 text-sm text-teal-200 opacity-75" data-i18n="cta.final.note">
                 Limited slots. $297 AUD — credited if we proceed. Serious inquiries only.
@@ -931,48 +931,12 @@
                     <span class="text-slate-700">•</span>
                     <span class="font-mono text-[10px]">GEELONG, VIC</span>
                     <a href="https://app.netlify.com/projects/sarkaops/deploys" target="_blank" class="ml-2">
-                        <img src="https://api.netlify.com/api/v1/badges/7a7a2b21-0eea-489f-97d3-5fa058cc4908/deploy-status" alt="Netlify Status" class="h-5">
+                        <img src="https://api.netlify.com/api/v1/badges/7a7a2b21-0eea-489f-97d3-5fa058cc4908/deploy-status" alt="Netlify Status" width="114" height="20" loading="lazy" class="h-5">
                     </a>
                 </div>
             </div>
         </div>
     </footer>
-
-    <!-- BOOKING MODAL -->
-    <div id="booking-modal" onclick="if (event.target.id === 'booking-modal') closeBookingModal()" class="hidden fixed inset-0 z-[100] bg-black/60 flex items-end md:items-center justify-center p-0 md:p-5 overflow-y-auto">
-        <div onclick="event.stopImmediatePropagation()" class="modal bg-white w-full md:max-w-lg md:rounded-3xl md:shadow-2xl max-h-[92vh] h-[92vh] md:h-auto md:max-h-[90vh] flex flex-col rounded-t-3xl overflow-hidden my-0 md:my-auto">
-            <!-- Mobile drag handle -->
-            <div class="md:hidden flex justify-center pt-3 pb-1">
-                <div class="w-10 h-1 rounded-full bg-slate-300"></div>
-            </div>
-            <div class="px-6 pt-3 md:pt-7 pb-5 bg-slate-50 border-b shrink-0">
-                <div class="flex justify-between items-start">
-                    <div>
-                        <div class="font-semibold text-2xl tracking-tight" data-i18n="booking.title">Book a Strategy Consult</div>
-                        <div class="text-sm text-slate-600 mt-1" data-i18n="booking.subtitle">30 minutes · $297 AUD · Credited if we proceed</div>
-                    </div>
-                    <button onclick="closeBookingModal()" 
-                            class="w-9 h-9 flex items-center justify-center text-3xl text-slate-400 hover:text-slate-600 active:bg-slate-100 rounded-full -mr-1 -mt-1">×</button>
-                </div>
-            </div>
-            
-            <div class="flex-1 min-h-0 overflow-y-auto overscroll-contain p-6 md:p-7">
-                <p class="text-sm mb-4 text-slate-600" data-i18n="booking.note">Serious inquiries only. The consult fee is credited in full toward your engagement if we move forward.</p>
-
-                <!-- Calendly: connect Stripe and enable payment on this event ($297 AUD) -->
-                <div class="calendly-inline-widget" data-url="https://calendly.com/sarka-sarka-ops/30min" style="min-width:320px;height:630px;"></div>
-                <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
-
-                <div class="text-[10px] text-center mt-5 text-slate-400">Enable Calendly payments for this event so the $297 fee is collected at booking.</div>
-            </div>
-            
-            <!-- Mobile close affordance -->
-            <div class="md:hidden bg-slate-50 px-6 py-4 border-t shrink-0">
-                <button onclick="closeBookingModal()" 
-                        class="w-full text-sm font-semibold text-slate-600 py-2 active:text-slate-900">Close</button>
-            </div>
-        </div>
-    </div>
 
     <!-- SERVICE DETAIL MODAL -->
     <div id="service-modal" onclick="if (event.target.id === 'service-modal') closeServiceModal()" class="hidden fixed inset-0 z-[100] bg-black/60 flex items-end md:items-center justify-center p-0 md:p-5 overflow-y-auto">
@@ -1010,8 +974,8 @@
             <div class="bg-slate-50 px-6 py-4 border-t flex items-center justify-between shrink-0 z-10">
                 <button onclick="closeServiceModal(); document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })" 
                         class="text-sm font-semibold text-slate-600 hover:text-slate-900 active:text-teal-700 py-1" data-i18n="modal.discuss">Discuss this engagement →</button>
-                <button onclick="closeServiceModal(); openBookingModal()" 
-                        class="px-5 py-2.5 bg-teal-800 hover:bg-teal-900 text-white text-sm font-semibold rounded-2xl" data-i18n="modal.book_call">Book consult — $297</button>
+                <a href="/book/" onclick="closeServiceModal()" 
+                        class="px-5 py-2.5 bg-teal-800 hover:bg-teal-900 text-white text-sm font-semibold rounded-2xl" data-i18n="modal.book_call">Book consult — $297</a>
             </div>
         </div>
     </div>

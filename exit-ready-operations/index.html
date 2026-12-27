@@ -6,6 +6,7 @@
     <meta name="description" content="Exit-Ready Operations: Build a service business that can thrive without you. Premium advisory for owners preparing for sale, succession, or step-back within 3–7 years.">
     <meta name="author" content="Sarka Espinosa">
     <title>Exit-Ready Operations | Sarka Espinosa</title>
+    <link rel="canonical" href="https://sarka-ops.com/exit-ready-operations/">
     
     <meta property="og:title" content="Exit-Ready Operations">
     <meta property="og:description" content="Systems, leadership, and customer experience designed so your business becomes a valuable, transferable asset.">
@@ -67,7 +68,7 @@
                     <a href="../index.html#services" class="nav-link text-slate-600 hover:text-slate-900 transition-colors">How I Help</a>
                     <a href="../index.html#about" class="nav-link text-slate-600 hover:text-slate-900 transition-colors">About</a>
                     <a href="../index.html#results" class="nav-link text-slate-600 hover:text-slate-900 transition-colors">Results</a>
-                    <a href="../insights/" class="nav-link text-slate-600 hover:text-slate-900 transition-colors" data-i18n="nav.insights">Perspectivas</a>
+                    <a href="../insights/" class="nav-link text-slate-600 hover:text-slate-900 transition-colors" data-i18n="nav.insights">Insights</a>
                     <a href="../index.html#contact" class="nav-link text-slate-600 hover:text-slate-900 transition-colors">Contact</a>
                     <select id="lang-select" class="text-sm border border-slate-300 rounded-xl px-2 py-1 bg-white focus:outline-none cursor-pointer">
                         <option value="en">EN</option>
@@ -88,10 +89,10 @@
                             class="px-5 py-2 text-sm font-semibold text-teal-800 hover:text-teal-900 transition-colors">
                         Get in touch
                     </button>
-                    <button onclick="openBookingModalFromPage()" 
-                            class="px-5 py-2.5 bg-teal-800 hover:bg-teal-900 active:bg-teal-950 transition text-white text-sm font-semibold rounded-2xl">
+                    <a href="/book/" onclick="openBookingModalFromPage(); return false;"
+                            class="inline-flex items-center justify-center px-5 py-2.5 bg-teal-800 hover:bg-teal-900 active:bg-teal-950 transition text-white text-sm font-semibold rounded-2xl">
                         Book Consult — $297
-                    </button>
+                    </a>
                 </div>
 
                 <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-600 hover:text-slate-900" aria-label="Menu">
@@ -107,7 +108,7 @@
                 <a href="../index.html#services" class="text-slate-600 hover:text-slate-900 py-1">How I Help</a>
                 <a href="../index.html#about" class="text-slate-600 hover:text-slate-900 py-1">About</a>
                 <a href="../index.html#results" class="text-slate-600 hover:text-slate-900 py-1">Results</a>
-                <a href="../insights/" class="text-slate-600 hover:text-slate-900 py-1" data-i18n="nav.insights">Perspectivas</a>
+                <a href="../insights/" class="text-slate-600 hover:text-slate-900 py-1" data-i18n="nav.insights">Insights</a>
                 <a href="../index.html#contact" class="text-slate-600 hover:text-slate-900 py-1">Contact</a>
                 <div class="py-1 flex items-center justify-between">
                     <span class="text-slate-500 text-xs">Language</span>
@@ -120,7 +121,7 @@
                 </div>
                 <div class="pt-4 border-t flex flex-col gap-y-3">
                     <button onclick="window.location.href='../index.html#contact'" class="text-left text-slate-600 hover:text-slate-900 py-1">Get in touch</button>
-                    <button onclick="openBookingModalFromPage()" class="w-full px-5 py-2.5 bg-teal-800 text-white text-sm font-semibold rounded-2xl">Book Consult — $297</button>
+                    <a href="/book/" onclick="openBookingModalFromPage(); return false;" class="block text-center w-full px-5 py-2.5 bg-teal-800 text-white text-sm font-semibold rounded-2xl">Book Consult — $297</a>
                 </div>
             </div>
         </div>
@@ -144,10 +145,10 @@
             </p>
             
             <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
-                <button onclick="openBookingModalFromPage()" 
-                        class="px-12 py-5 bg-teal-800 hover:bg-teal-900 text-white font-semibold rounded-2xl text-lg transition">
+                <a href="/book/" onclick="openBookingModalFromPage(); return false;"
+                        class="inline-flex items-center justify-center px-12 py-5 bg-teal-800 hover:bg-teal-900 text-white font-semibold rounded-2xl text-lg transition">
                     Book Strategy Consult — $297 →
-                </button>
+                </a>
                 <a href="#framework" 
                    class="px-9 h-14 border border-slate-300 hover:bg-slate-50 font-semibold rounded-2xl text-base flex items-center justify-center transition">
                     See the framework
@@ -393,10 +394,10 @@
                 
                 <p class="mt-4 text-lg" data-i18n="exit.investment_desc2">The best next step is a paid Strategy Consult ($297 AUD — credited if we proceed).</p>
                 
-                <button onclick="openBookingModalFromPage()" 
-                        class="mt-6 px-12 py-5 bg-white hover:bg-slate-100 text-teal-900 font-semibold rounded-2xl text-lg transition" data-i18n="exit.investment_cta">
+                <a href="/book/" onclick="openBookingModalFromPage(); return false;"
+                        class="inline-flex items-center justify-center mt-6 px-12 py-5 bg-white hover:bg-slate-100 text-teal-900 font-semibold rounded-2xl text-lg transition" data-i18n="exit.investment_cta">
                     Book Your Strategy Consult — $297 →
-                </button>
+                </a>
                 
                 <p class="mt-4 text-sm text-teal-200" data-i18n="exit.investment_note">Limited capacity. Serious inquiries only.</p>
             </div>
@@ -452,51 +453,6 @@
             </div>
         </div>
     </footer>
-
-    <!-- BOOKING MODAL -->
-    <div id="booking-modal" onclick="if (event.target.id === 'booking-modal') closeBookingModalFromPage()" class="hidden fixed inset-0 z-[100] bg-black/60 flex items-end md:items-center justify-center p-0 md:p-5 overflow-y-auto">
-        <div onclick="event.stopImmediatePropagation()" class="modal bg-white w-full md:max-w-lg md:rounded-3xl md:shadow-2xl max-h-[92vh] h-[92vh] md:h-auto md:max-h-[90vh] flex flex-col rounded-t-3xl overflow-hidden my-0 md:my-auto">
-            <div class="md:hidden flex justify-center pt-3 pb-1">
-                <div class="w-10 h-1 rounded-full bg-slate-300"></div>
-            </div>
-            <div class="px-6 pt-3 md:pt-7 pb-5 bg-slate-50 border-b shrink-0">
-                <div class="flex justify-between items-start">
-                    <div>
-                        <div class="font-semibold text-2xl tracking-tight">Book a Strategy Consult</div>
-                        <div class="text-sm text-slate-600 mt-1">30 minutes · $297 AUD · Credited if we proceed</div>
-                    </div>
-                    <button onclick="closeBookingModalFromPage()" class="w-9 h-9 flex items-center justify-center text-3xl text-slate-400 hover:text-slate-600 active:bg-slate-100 rounded-full -mr-1 -mt-1">×</button>
-                </div>
-            </div>
-            
-            <div class="flex-1 min-h-0 overflow-y-auto overscroll-contain p-6 md:p-7">
-                <div class="text-sm mb-4 text-slate-600">This conversation is specifically for owners exploring Exit-Ready Operations work.</div>
-                
-                <!-- Calendly embed - replace the data-url with your real Calendly link -->
-                <div class="calendly-inline-widget" data-url="https://calendly.com/sarka-sarka-ops/30min" style="min-width:320px;height:630px;"></div>
-                <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
-
-                <!-- Fallback if embed not ready -->
-                <!-- 
-                <div class="rounded-2xl border border-slate-200 p-6 md:p-8 text-center bg-slate-50">
-                    <div class="font-medium mb-2">Scheduling coming soon</div>
-                    <p class="text-sm text-slate-500 mb-6">In the meantime, email me directly and I’ll send you available times.</p>
-                    
-                    <a href="mailto:sarka@sarka-ops.com?subject=Exit-Ready%20Operations%20Enquiry" 
-                       class="inline-block text-sm font-semibold bg-white border px-6 py-2.5 rounded-2xl hover:bg-slate-100 active:bg-slate-200">
-                        Email Sarka directly
-                    </a>
-                </div>
-                -->
-
-                <div class="text-[10px] text-center mt-5 text-slate-400">I typically respond within a few hours during business days.</div>
-            </div>
-            
-            <div class="md:hidden bg-slate-50 px-6 py-4 border-t sticky bottom-0">
-                <button onclick="closeBookingModalFromPage()" class="w-full text-sm font-semibold text-slate-600 py-2 active:text-slate-900">Close</button>
-            </div>
-        </div>
-    </div>
 
     <script src="../js/main.js"></script>
     

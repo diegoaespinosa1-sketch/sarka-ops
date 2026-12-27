@@ -192,7 +192,7 @@ function initTestimonials() {
             </div>
             <div class="mt-8 pt-5 border-t border-slate-200 flex items-center gap-x-3">
                 ${t.photo 
-                    ? `<img src="${t.photo}" alt="${t.name}" class="w-16 h-16 md:w-20 md:h-20 rounded-xl object-cover object-center flex-shrink-0 ring-1 ring-slate-200" width="80" height="80">` 
+                    ? `<img src="${t.photo}" alt="${t.name}" class="w-16 h-16 md:w-20 md:h-20 rounded-xl object-cover object-center flex-shrink-0 ring-1 ring-slate-200" width="80" height="80" loading="lazy">` 
                     : `<div class="w-11 h-11 rounded-full bg-slate-900 text-white flex-shrink-0 flex items-center justify-center text-xs font-bold tracking-wide">${t.name.split(' ').map(n => n[0]).join('')}</div>`
                 }
                 <div>
@@ -301,6 +301,7 @@ function openBookingModal() {
 
 function closeBookingModal() {
     const modal = document.getElementById('booking-modal');
+    if (!modal) return;
     const sheet = modal.querySelector('.modal');
     if (sheet) sheet.style.transform = '';
     modal.classList.remove('flex');
@@ -372,9 +373,9 @@ function initKeyboardControls() {
             const booking = document.getElementById('booking-modal');
             const service = document.getElementById('service-modal');
             
-            if (!booking.classList.contains('hidden')) {
+            if (booking && !booking.classList.contains('hidden')) {
                 closeBookingModal();
-            } else if (!service.classList.contains('hidden')) {
+            } else if (service && !service.classList.contains('hidden')) {
                 closeServiceModal();
             }
         }
@@ -382,7 +383,7 @@ function initKeyboardControls() {
         // Quick "b" key opens booking (nice power-user touch)
         if (e.key.toLowerCase() === 'b' && document.activeElement.tagName === 'BODY') {
             const booking = document.getElementById('booking-modal');
-            if (booking.classList.contains('hidden')) {
+            if (!booking || booking.classList.contains('hidden')) {
                 openBookingModal();
             }
         }

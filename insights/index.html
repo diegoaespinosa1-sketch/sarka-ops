@@ -6,6 +6,7 @@
     <meta name="description" content="Thought leadership on customer experience, operations, and leadership for ambitious service businesses. Practical insights from Sarka Espinosa.">
     <meta name="author" content="Sarka Espinosa">
     <title>Insights | Thought Leadership — Sarka Espinosa</title>
+    <link rel="canonical" href="https://sarka-ops.com/insights/">
     
     <!-- Open Graph -->
     <meta property="og:title" content="Insights | Thought Leadership from Sarka Espinosa">
@@ -77,10 +78,10 @@
                             class="px-5 py-2 text-sm font-semibold text-teal-800 hover:text-teal-900 transition-colors">
                         Get in touch
                     </button>
-                    <button onclick="openBookingModalFromInsights()" 
-                            class="px-5 py-2.5 bg-teal-800 hover:bg-teal-900 active:bg-teal-950 transition text-white text-sm font-semibold rounded-2xl">
+                    <a href="/book/" onclick="openBookingModalFromInsights(); return false;"
+                            class="inline-flex items-center justify-center px-5 py-2.5 bg-teal-800 hover:bg-teal-900 active:bg-teal-950 transition text-white text-sm font-semibold rounded-2xl">
                         Book Consult — $297
-                    </button>
+                    </a>
                 </div>
 
                 <!-- Mobile Menu Button -->
@@ -102,7 +103,7 @@
                 <a href="../index.html#contact" class="text-slate-600 hover:text-slate-900 py-1">Contact</a>
                 <div class="pt-4 border-t flex flex-col gap-y-3">
                     <button onclick="window.location.href='../index.html#contact'" class="text-left text-slate-600 hover:text-slate-900 py-1">Get in touch</button>
-                    <button onclick="openBookingModalFromInsights()" class="w-full px-5 py-2.5 bg-teal-800 text-white text-sm font-semibold rounded-2xl">Book Consult — $297</button>
+                    <a href="/book/" onclick="openBookingModalFromInsights(); return false;" class="block text-center w-full px-5 py-2.5 bg-teal-800 text-white text-sm font-semibold rounded-2xl">Book Consult — $297</a>
                 </div>
             </div>
         </div>
@@ -187,7 +188,7 @@
                 </div>
                 
                 <h3 class="font-semibold text-2xl tracking-tight leading-tight group-hover:text-teal-700 transition-colors">
-                    Transferable Systems: Transferable Systems: Turning Frontline Staff into Your Best CX Asset
+                    Transferable Systems: Turning Frontline Staff into Your Best CX Asset
                 </h3>
                 
                 <p class="mt-4 text-sm text-slate-600 line-clamp-3 flex-1">
@@ -312,10 +313,10 @@
             <div class="text-sm uppercase tracking-[2px] text-teal-700 mb-3">Working on something bigger?</div>
             <h2 class="text-3xl md:text-4xl font-semibold tracking-tight">Let’s explore how these ideas apply to your business.</h2>
             
-            <button onclick="openBookingModalFromInsights()" 
-                    class="mt-8 px-8 py-3.5 bg-teal-800 hover:bg-teal-900 text-white font-semibold rounded-2xl text-base transition">
+            <a href="/book/" onclick="openBookingModalFromInsights(); return false;"
+                    class="inline-flex items-center justify-center mt-8 px-8 py-3.5 bg-teal-800 hover:bg-teal-900 text-white font-semibold rounded-2xl text-base transition">
                 Book Strategy Consult — $297
-            </button>
+            </a>
             <p class="mt-3 text-xs text-slate-500">$297 AUD · Credited if we proceed</p>
         </div>
     </div>
@@ -339,45 +340,6 @@
             </div>
         </div>
     </footer>
-
-    <!-- BOOKING MODAL -->
-    <div id="booking-modal" onclick="if (event.target.id === 'booking-modal') closeBookingModalFromInsights()" class="hidden fixed inset-0 z-[100] bg-black/60 flex items-end md:items-center justify-center p-0 md:p-5">
-        <div onclick="event.stopImmediatePropagation()" class="modal bg-white w-full md:max-w-lg md:rounded-3xl md:shadow-2xl h-[82vh] md:h-auto flex flex-col rounded-t-3xl overflow-hidden">
-            <div class="md:hidden flex justify-center pt-3 pb-1">
-                <div class="w-10 h-1 rounded-full bg-slate-300"></div>
-            </div>
-            <div class="px-6 pt-3 md:pt-7 pb-5 bg-slate-50 border-b">
-                <div class="flex justify-between items-start">
-                    <div>
-                        <div class="font-semibold text-2xl tracking-tight">Book a Strategy Call</div>
-                        <div class="text-sm text-slate-600 mt-1">30 minutes · $297 AUD · Credited if we proceed</div>
-                    </div>
-                    <button onclick="closeBookingModalFromInsights()" class="w-9 h-9 flex items-center justify-center text-3xl text-slate-400 hover:text-slate-600 active:bg-slate-100 rounded-full -mr-1 -mt-1">×</button>
-                </div>
-            </div>
-            
-            <div class="flex-1 overflow-y-auto p-6 md:p-7">
-                <div class="text-sm mb-4 text-slate-600">Choose a time that works for you. I’ll send a calendar invite immediately.</div>
-                
-                <!-- Calendly embed - replace the data-url with your real Calendly link -->
-                <div class="calendly-inline-widget" data-url="https://calendly.com/sarka-sarka-ops/30min" style="min-width:320px;height:630px;"></div>
-                <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
-
-                <!-- Fallback if embed not ready -->
-                <!-- 
-                <!-- Calendly embed -->
-                <div class="calendly-inline-widget" data-url="https://calendly.com/sarka-sarka-ops/30min" style="min-width:320px;height:630px;"></div>
-                <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
-                -->
-
-                <div class="text-[10px] text-center mt-5 text-slate-400">I typically respond within a few hours during business days.</div>
-            </div>
-            
-            <div class="md:hidden bg-slate-50 px-6 py-4 border-t sticky bottom-0">
-                <button onclick="closeBookingModalFromInsights()" class="w-full text-sm font-semibold text-slate-600 py-2 active:text-slate-900">Close</button>
-            </div>
-        </div>
-    </div>
 
     <script src="../js/main.js"></script>
     
@@ -420,6 +382,7 @@
         
         function closeBookingModalFromInsights() {
             const modal = document.getElementById('booking-modal');
+            if (!modal) return;
             modal.classList.remove('flex');
             modal.classList.add('hidden');
             document.body.style.overflow = '';
@@ -429,7 +392,7 @@
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 const booking = document.getElementById('booking-modal');
-                if (!booking.classList.contains('hidden')) {
+                if (booking && !booking.classList.contains('hidden')) {
                     closeBookingModalFromInsights();
                 }
             }
