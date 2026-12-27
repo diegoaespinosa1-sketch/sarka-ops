@@ -141,46 +141,6 @@ const testimonials = [
         photo: "assets/testimonials/jillian-thankyou.jpg",
         photoCaption: "Handwritten thank-you — pre-opening project"
     },
-    {
-        quote: "Thank you for your hard work and dedication towards the project. You have been a pleasure to work with. Your attention to detail and eagerness to learn is amazing. Look forward to working with you again!",
-        name: "Stephanie",
-        role: "Project team",
-        company: "Victoria apartment hotel (pre-opening)",
-        photo: "assets/testimonials/stephanie-thankyou.jpg",
-        photoCaption: "Handwritten thank-you — pre-opening project"
-    },
-    {
-        quote: "Thank you for all of your hard work and dedication towards the project. You have been a pleasure to work with. Your attention to detail and eagerness to learn is amazing. Look forward to working with you again!",
-        name: "Josh",
-        role: "Project team",
-        company: "Victoria apartment hotel (pre-opening)",
-        photo: "assets/testimonials/josh-thankyou.jpg",
-        photoCaption: "Handwritten thank-you — pre-opening project"
-    },
-    {
-        quote: "Thank you for your hard work and dedication towards the project. You have been a pleasure to work with. Your attention to detail and eagerness to learn is amazing. Look forward to working with you again!",
-        name: "Thalia",
-        role: "Project team",
-        company: "Victoria apartment hotel (pre-opening)",
-        photo: "assets/testimonials/thalia-thankyou.jpg",
-        photoCaption: "Handwritten thank-you — pre-opening project"
-    },
-    {
-        quote: "Thank you for your hard work and dedication towards the project. You have been a pleasure to work with. Your attention to detail and eagerness to learn is amazing. Look forward to working with you again!",
-        name: "Chloe",
-        role: "Project team",
-        company: "Victoria apartment hotel (pre-opening)",
-        photo: "assets/testimonials/chloe-thankyou.jpg",
-        photoCaption: "Handwritten thank-you — pre-opening project"
-    },
-    {
-        quote: "Thank you for your hard work and dedication towards the project. You have been a pleasure to work with. Your attention to detail and eagerness to learn is amazing. Look forward to working with you again!",
-        name: "Justin",
-        role: "Project team",
-        company: "Victoria apartment hotel (pre-opening)",
-        photo: "assets/testimonials/justin-thankyou.jpg",
-        photoCaption: "Handwritten thank-you — pre-opening project"
-    },
     // Legacy clients
     {
         quote: "Working with Sarka has been incredible. It hasn’t always been easy, but we can clearly see the results in how much we’ve improved our services.",
