@@ -500,7 +500,7 @@
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 const booking = document.getElementById('booking-modal');
-                if (!booking.classList.contains('hidden')) {
+                if (booking && !booking.classList.contains('hidden')) {
                     closeBookingModalFromPage();
                 }
             }
