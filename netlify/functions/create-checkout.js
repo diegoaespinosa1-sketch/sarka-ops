@@ -1,10 +1,10 @@
 /**
- * Hosted Stripe Checkout for the $297 Strategy Consult.
+ * Hosted Stripe Checkout for the 20-minute fit call booking fee.
  * POST body may include { priceId }; only the allowlisted price is accepted.
  * Returns { url } for window.location redirect.
  */
-const STRATEGY_CONSULT_PRICE_ID = "price_1UE0cAC0E7c7eZEZy3vGcU0D";
-const ALLOWED_PRICE_IDS = new Set([STRATEGY_CONSULT_PRICE_ID]);
+const BOOKING_FEE_PRICE_ID = "price_1Ut37aC0E7c7eZEZf4mRnX46";
+const ALLOWED_PRICE_IDS = new Set([BOOKING_FEE_PRICE_ID]);
 
 exports.handler = async (event) => {
   if (event.httpMethod === "OPTIONS") {
@@ -35,7 +35,7 @@ exports.handler = async (event) => {
     process.env.URL || process.env.DEPLOY_PRIME_URL || "https://sarka-ops.com";
 
   try {
-    let priceId = STRATEGY_CONSULT_PRICE_ID;
+    let priceId = BOOKING_FEE_PRICE_ID;
     if (event.body) {
       const parsed = JSON.parse(event.body);
       if (parsed.priceId) {
