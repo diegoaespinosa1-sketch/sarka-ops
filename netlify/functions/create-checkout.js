@@ -3,7 +3,7 @@
  * POST body may include { priceId }; only the allowlisted price is accepted.
  * Returns { url } for window.location redirect.
  */
-const BOOKING_FEE_PRICE_ID = "price_1Ut37aC0E7c7eZEZf4mRnX46";
+const BOOKING_FEE_PRICE_ID = "price_1Ut3BMC0E7c7eZEZotk8LI7d";
 const ALLOWED_PRICE_IDS = new Set([BOOKING_FEE_PRICE_ID]);
 
 exports.handler = async (event) => {
