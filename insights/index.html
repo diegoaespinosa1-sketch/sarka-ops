@@ -80,7 +80,7 @@
                     </button>
                     <a href="/book/" onclick="openBookingModalFromInsights(); return false;"
                             class="inline-flex items-center justify-center px-5 py-2.5 bg-teal-800 hover:bg-teal-900 active:bg-teal-950 transition text-white text-sm font-semibold rounded-2xl">
-                        Book Consult
+                        <span data-i18n="nav.book_call">Book your fit call</span>
                     </a>
                 </div>
 
@@ -103,7 +103,7 @@
                 <a href="../index.html#contact" class="text-slate-600 hover:text-slate-900 py-1">Contact</a>
                 <div class="pt-4 border-t flex flex-col gap-y-3">
                     <button onclick="window.location.href='../index.html#contact'" class="text-left text-slate-600 hover:text-slate-900 py-1">Get in touch</button>
-                    <a href="/book/" onclick="openBookingModalFromInsights(); return false;" class="block text-center w-full px-5 py-2.5 bg-teal-800 text-white text-sm font-semibold rounded-2xl">Book Consult</a>
+                    <a href="/book/" onclick="openBookingModalFromInsights(); return false;" class="block text-center w-full px-5 py-2.5 bg-teal-800 text-white text-sm font-semibold rounded-2xl"><span data-i18n="nav.book_call">Book your fit call</span></a>
                 </div>
             </div>
         </div>
@@ -315,9 +315,9 @@
             
             <a href="/book/" onclick="openBookingModalFromInsights(); return false;"
                     class="inline-flex items-center justify-center mt-8 px-8 py-3.5 bg-teal-800 hover:bg-teal-900 text-white font-semibold rounded-2xl text-base transition">
-                Book Consult
+                <span data-i18n="nav.book_call">Book your fit call</span>
             </a>
-            <p data-i18n="article.pricing" class="mt-3 text-xs text-slate-500">Free 20-minute fit call, then a paid Exit-Ready Diagnostic at $3,500 + GST, credited toward the Audit.<br>All prices in AUD, excluding GST.</p>
+            <p data-i18n="article.pricing" class="mt-3 text-xs text-slate-500">20-minute fit call. The booking fee is <span data-booking-fee>$500 + GST</span>, credited toward the $3,500 + GST Exit-Ready Diagnostic if you proceed. The Diagnostic is invoiced after the call less the $500, and the Diagnostic is credited toward the Audit.<br>All prices in AUD, excluding GST.</p>
         </div>
     </div>
 
@@ -341,6 +341,7 @@
         </div>
     </footer>
 
+    <script src="../js/booking-fee.js"></script>
     <script src="../js/main.js"></script>
     
     <script>

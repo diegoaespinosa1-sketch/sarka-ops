@@ -49,7 +49,7 @@
           "price": "3500",
           "priceCurrency": "AUD",
           "url": "https://sarka-ops.com/exit-ready-operations/",
-          "description": "Starting point: a free 20-minute fit call, then a paid Exit-Ready Diagnostic at $3,500 + GST, credited toward the Audit. All prices in AUD, excluding GST. All sales final — see Terms.",
+          "description": "Starting point: a 20-minute fit call. The booking fee is $500 + GST, credited toward the $3,500 + GST Exit-Ready Diagnostic if you proceed. The Diagnostic is invoiced after the call less the $500, and the Diagnostic is credited toward the Audit. All prices in AUD, excluding GST. All sales final — see Terms.",
           "availability": "https://schema.org/InStock",
           "priceSpecification": {
             "@type": "PriceSpecification",
@@ -310,7 +310,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2z" />
                         </svg>
-                        <span data-i18n="nav.book_call">Book Consult</span>
+                        <span data-i18n="nav.book_call">Book your fit call</span>
                     </a>
                 </div>
 
@@ -346,7 +346,7 @@
                 </div>
                 <div class="pt-3 border-t flex flex-col gap-y-3">
                     <a href="#contact" class="py-2 text-center text-slate-700 font-semibold border border-slate-200 rounded-2xl">Get in touch</a>
-                    <a href="/book/" onclick="document.getElementById('mobile-menu').classList.add('hidden')" class="py-3 bg-amber-400 text-slate-950 font-semibold rounded-2xl text-center">Book Consult</a>
+                    <a href="/book/" onclick="document.getElementById('mobile-menu').classList.add('hidden')" class="py-3 bg-amber-400 text-slate-950 font-semibold rounded-2xl text-center"><span data-i18n="nav.book_call">Book your fit call</span></a>
                 </div>
             </div>
         </div>
@@ -380,7 +380,7 @@
                     <div class="mt-9 flex flex-wrap items-center gap-3">
                         <a href="/book/" onclick="openBookingModal(); return false;"
                                 class="inline-flex items-center justify-center gap-x-2 bg-amber-400 hover:bg-amber-300 active:bg-white transition-all text-slate-950 px-7 h-12 rounded-2xl text-sm font-semibold">
-                            <span data-i18n="hero.cta_book">Book a Consult</span>
+                            <span data-i18n="hero.cta_book">Book your fit call</span>
                             <span aria-hidden="true">→</span>
                         </a>
 
@@ -541,7 +541,7 @@
             </div>
 
             <p class="mt-8 text-center text-[13px] text-slate-500" data-i18n="services.entry">
-                Entry point: free 20-minute fit call, then a paid Exit-Ready Diagnostic at $3,500 + GST, credited toward the Audit. All prices in AUD, excluding GST.
+                Entry point: 20-minute fit call. The booking fee is <span data-booking-fee>$500 + GST</span>, credited toward the $3,500 + GST Exit-Ready Diagnostic if you proceed. The Diagnostic is invoiced after the call less the $500, and the Diagnostic is credited toward the Audit. All prices in AUD, excluding GST.
             </p>
         </div>
     </section>
@@ -674,7 +674,7 @@
                 <div class="process-step bg-slate-800/70 border border-slate-700 rounded-3xl p-8">
                     <div class="text-teal-400 font-mono text-sm font-semibold tracking-widest">01</div>
                     <div class="mt-4 font-semibold text-xl text-white" data-i18n="engagements.step1_title">Fit Call &amp; Exit-Ready Diagnostic</div>
-                    <p class="mt-3 text-sm text-slate-300" data-i18n="engagements.step1_desc">Free 20-minute fit call, then a paid Exit-Ready Diagnostic at $3,500 + GST, credited toward the Audit.<br>All prices in AUD, excluding GST.</p>
+                    <p class="mt-3 text-sm text-slate-300" data-i18n="engagements.step1_desc">20-minute fit call. The booking fee is <span data-booking-fee>$500 + GST</span>, credited toward the $3,500 + GST Exit-Ready Diagnostic if you proceed. The Diagnostic is invoiced after the call less the $500, and the Diagnostic is credited toward the Audit.<br>All prices in AUD, excluding GST.</p>
                 </div>
                 <div class="process-step bg-slate-800/70 border border-slate-700 rounded-3xl p-8">
                     <div class="text-teal-400 font-mono text-sm font-semibold tracking-widest">02</div>
@@ -848,16 +848,16 @@
             <h2 class="text-3xl md:text-5xl font-semibold tracking-tight leading-tight" data-i18n="cta.final.title">Ready to Make Your Business Truly Independent?</h2>
             
             <p class="mt-4 text-xl text-teal-100 max-w-2xl mx-auto" data-i18n="cta.final.subtitle">
-                Let’s start with a free 20-minute fit call. I’ll review your current situation and show you the biggest opportunities to build real independence and protect (or increase) value.
-            </p>
+                        Let’s start with a 20-minute fit call. I’ll review your current situation and show you the biggest opportunities to build real independence and protect (or increase) value. The booking fee is <span data-booking-fee>$500 + GST</span>, credited toward the $3,500 + GST Exit-Ready Diagnostic if you proceed. The Diagnostic is invoiced after the call less the $500, and the Diagnostic is credited toward the Audit.
+                    </p>
 
             <a href="/book/" onclick="openBookingModal(); return false;" 
                     class="mt-8 inline-flex items-center justify-center bg-amber-400 hover:bg-amber-300 active:bg-white text-black font-semibold px-10 py-4 rounded-2xl text-lg transition">
-                <span data-i18n="cta.final.book">Book Consult</span> <span class="ml-2">→</span>
+                <span data-i18n="cta.final.book">Book your fit call</span> <span class="ml-2">→</span>
             </a>
 
             <p class="mt-6 text-sm text-teal-200 opacity-75" data-i18n="cta.final.note">
-                Limited slots. Free 20-minute fit call, then a paid Exit-Ready Diagnostic at $3,500 + GST, credited toward the Audit. Serious inquiries only.
+                Limited slots. 20-minute fit call. The booking fee is <span data-booking-fee>$500 + GST</span>, credited toward the $3,500 + GST Exit-Ready Diagnostic if you proceed. The Diagnostic is invoiced after the call less the $500, and the Diagnostic is credited toward the Audit. Serious inquiries only.
             </p>
             <p class="mt-2 text-sm text-teal-200/70" data-i18n="cta.final.pricing">
                 Exit-Ready Audit + 90-Day Plan (flagship): from $15,000 + GST, typically $15,000–$20,000.<br>Systems Build: from $25,000 + GST, scoped after the Audit.<br>Fractional CX &amp; Operations Leadership: from $8,000 + GST a month, 3-month minimum.<br>All prices in AUD, excluding GST.
@@ -901,7 +901,7 @@
                     </div>
 
                     <div class="mt-9 pt-8 border-t text-xs text-slate-500" data-i18n="contact.entry">
-                        Prefer a structured next step? Start with a free 20-minute fit call, then a paid Exit-Ready Diagnostic at $3,500 + GST, credited toward the Audit.<br>All prices in AUD, excluding GST.
+                        Prefer a structured next step? Start with a 20-minute fit call. The booking fee is <span data-booking-fee>$500 + GST</span>, credited toward the $3,500 + GST Exit-Ready Diagnostic if you proceed. The Diagnostic is invoiced after the call less the $500, and the Diagnostic is credited toward the Audit.<br>All prices in AUD, excluding GST.
                     </div>
                 </div>
             </div>
@@ -1022,7 +1022,7 @@
                 <button onclick="closeServiceModal(); document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })" 
                         class="text-sm font-semibold text-slate-600 hover:text-slate-900 active:text-teal-700 py-1" data-i18n="modal.discuss">Discuss this engagement →</button>
                 <a href="/book/" onclick="closeServiceModal()" 
-                        class="px-5 py-2.5 bg-teal-800 hover:bg-teal-900 text-white text-sm font-semibold rounded-2xl" data-i18n="modal.book_call">Book consult</a>
+                        class="px-5 py-2.5 bg-teal-800 hover:bg-teal-900 text-white text-sm font-semibold rounded-2xl" data-i18n="modal.book_call">Book your fit call</a>
             </div>
         </div>
     </div>
@@ -1063,6 +1063,7 @@
         </div>
     </div>
 
+    <script src="js/booking-fee.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>

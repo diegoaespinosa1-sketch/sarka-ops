@@ -3,96 +3,524 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Book a paid strategy consult with Sarka Espinosa — $297 AUD, credited toward an engagement if we proceed.">
-    <title>Strategy Consult — $297 AUD | Sarka Espinosa</title>
+    <meta name="description" content="Book your 20-minute fit call — Sarka Espinosa. The booking fee is $500 + GST, credited toward the $3,500 + GST Exit-Ready Diagnostic if you proceed. The Diagnostic is invoiced after the call less the $500, and the Diagnostic is credited toward the Audit.">
+    <title>Book your 20-minute fit call | Sarka Espinosa</title>
     <link rel="canonical" href="https://sarka-ops.com/book/">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f766e'/%3E%3Ctext x='50' y='65' font-size='48' font-family='system-ui' fill='white' text-anchor='middle' font-weight='700'%3ES%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/booking-fee.js"></script>
+    <style>
+        * { box-sizing: border-box; }
+        [hidden] { display: none !important; }
+        body { margin: 0; font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1e293b; background: #f8fafc; }
+        .book-nav { background: #fff; border-bottom: 1px solid #e2e8f0; }
+        .book-nav-inner { max-width: 768px; margin: auto; min-height: 64px; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+        .brand { font-weight: 600; color: #0f172a; text-decoration: none; }
+        .nav-actions { display: flex; align-items: center; gap: 16px; font-size: 14px; }
+        .nav-actions a { color: #475569; text-decoration: none; }
+        .book-main { max-width: 768px; margin: 0 auto; padding: 40px 20px 64px; }
+        .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 11px; font-weight: 600; color: #0f766e; margin: 0 0 12px; }
+        h1 { font-size: clamp(28px, 5vw, 38px); line-height: 1.15; letter-spacing: -.025em; color: #0f172a; margin: 0; }
+        h2 { font-size: 24px; line-height: 1.25; color: #0f172a; margin: 0 0 12px; }
+        p { line-height: 1.6; }
+        .intro { margin: 16px 0 8px; color: #475569; font-size: 16px; }
+        .diag { margin: 0; color: #475569; font-size: 14px; }
+        .card { margin-top: 28px; background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px; box-shadow: 0 1px 3px rgb(15 23 42 / .06); }
+        @media (min-width: 640px) { .card { padding: 32px; } .book-main { padding-top: 56px; } }
+        fieldset { border: 0; padding: 0; margin: 0 0 28px; min-width: 0; }
+        legend, .field-label { display: block; font-weight: 600; color: #0f172a; margin: 0 0 12px; padding: 0; line-height: 1.4; }
+        .options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+        .option { display: flex; align-items: center; gap: 10px; min-height: 48px; border: 1px solid #cbd5e1; border-radius: 12px; padding: 10px 12px; cursor: pointer; font-size: 15px; background: #fff; }
+        .option:hover { border-color: #0f766e; }
+        .option:has(input:checked) { border-color: #0f766e; background: #f0fdfa; }
+        input[type=radio] { width: 18px; height: 18px; margin: 0; flex: none; accent-color: #0f766e; }
+        select { min-height: 44px; border: 1px solid #94a3b8; border-radius: 10px; padding: 8px 10px; background: #fff; color: #0f172a; font: inherit; max-width: 100%; }
+        #service-type { width: 100%; font-size: 16px; }
+        .type-field { margin-top: 16px; }
+        .primary, .secondary { display: inline-flex; justify-content: center; align-items: center; text-align: center; min-height: 48px; border-radius: 12px; padding: 12px 24px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; }
+        .primary { background: #115e59; color: #fff; border: 1px solid #115e59; }
+        .primary:hover { background: #134e4a; }
+        .secondary { background: #fff; color: #115e59; border: 1px solid #99b8b5; }
+        .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+        .small { font-size: 13px; color: #475569; margin: 0 0 24px; }
+        .form .small:last-child { margin: 16px 0 0; }
+        .footer-note { margin-top: 24px; font-size: 13px; color: #475569; }
+        .error { margin: 0 0 20px; padding: 12px 14px; border-radius: 10px; background: #fef2f2; color: #991b1b; font-size: 14px; }
+        #calendly-embed iframe { display: block; width: 100%; height: 720px; border: 0; margin-top: 20px; border-radius: 12px; }
+        :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+        @media (max-width: 480px) {
+            .options.revenue { grid-template-columns: 1fr; }
+            .primary#fit-submit { width: 100%; }
+            .actions > a, .actions > button { flex: 1 1 100%; }
+        }
+        .checkout-status { font-size: 14px; color: #475569; }
+        .checkout-error { margin: 20px 0 0; }
+        button:disabled { opacity: .6; cursor: not-allowed; }
+    </style>
 </head>
-<body class="font-sans antialiased text-slate-800 bg-slate-50">
-    <nav class="border-b border-slate-200 bg-white">
-        <div class="max-w-3xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="/" class="font-semibold tracking-tight text-slate-900">Sarka Espinosa</a>
-            <a href="/" class="text-sm text-slate-500 hover:text-slate-800">← Back</a>
+<body>
+    <nav class="book-nav">
+        <div class="book-nav-inner">
+            <a href="/" class="brand">Sarka Espinosa</a>
+            <div class="nav-actions">
+                <label class="sr-only" for="book-lang" data-t="language">Language</label>
+                <select id="book-lang">
+                    <option value="en">EN</option>
+                    <option value="es">ES</option>
+                    <option value="fr">FR</option>
+                    <option value="cz">CZ</option>
+                </select>
+                <a href="/" data-t="back">← Back</a>
+            </div>
         </div>
     </nav>
 
-    <main class="max-w-3xl mx-auto px-6 py-12 md:py-16">
-        <div class="uppercase tracking-[2px] text-[11px] font-semibold text-teal-700 mb-3">STRATEGY CONSULT</div>
-        <h1 class="text-3xl md:text-4xl font-semibold tracking-tight text-slate-900">Book a Strategy Consult</h1>
-        <p class="mt-3 text-slate-600 text-[15px] md:text-base leading-relaxed max-w-xl">
-            30 minutes · <strong>$297 AUD</strong> · Credited in full toward your engagement if we proceed.
-            Serious inquiries only.
-        </p>
+    <main class="book-main">
+        <p class="eyebrow" data-t="eyebrow">FIT CALL</p>
+        <h1 data-t="title">Book your 20-minute fit call</h1>
+        <p class="intro" data-t="intro">Answer three short questions to see whether this call is the right fit for your business.</p>
+        <p class="diag"><span data-t="diag">The booking fee is $500 + GST, credited toward the $3,500 + GST Exit-Ready Diagnostic if you proceed. The Diagnostic is invoiced after the call less the $500, and the Diagnostic is credited toward the Audit.</span> <span data-t="currency">All prices in AUD, excluding GST.</span></p>
 
-        <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-5 md:p-8 shadow-sm">
-            <div id="checkout-status" class="text-sm text-slate-500 mb-4">Preparing secure checkout…</div>
-            <div id="checkout-form">
-                <button
-                    id="pay-button"
-                    type="button"
-                    class="w-full md:w-auto px-8 py-3.5 bg-teal-800 hover:bg-teal-900 text-white font-semibold rounded-2xl disabled:opacity-60 disabled:cursor-not-allowed"
-                >
-                    Pay $297 AUD — continue to Stripe
-                </button>
+        <form id="fit-form" class="card form" novalidate autocomplete="off" aria-describedby="fit-privacy">
+            <p id="fit-error" class="error" role="alert" hidden></p>
+            <p class="small" data-t="required">All questions are required.</p>
+
+            <fieldset id="revenue-group" aria-describedby="fit-error">
+                <legend data-t="q1">What is your business’s annual revenue?</legend>
+                <div class="options revenue"><label class="option" for="revenue-under"><input type="radio" id="revenue-under" name="revenue" value="under" required> <span data-t="under">Under $5M AUD</span></label><label class="option" for="revenue-mid"><input type="radio" id="revenue-mid" name="revenue" value="mid" required> <span data-t="mid">$5M–$20M AUD</span></label><label class="option" for="revenue-high"><input type="radio" id="revenue-high" name="revenue" value="high" required> <span data-t="high">$20M–$50M AUD</span></label><label class="option" for="revenue-top"><input type="radio" id="revenue-top" name="revenue" value="top" required> <span data-t="top">$50M+ AUD</span></label></div>
+            </fieldset>
+
+            <fieldset id="service-group" aria-describedby="fit-error">
+                <legend data-t="q2">Is your business a service business?</legend>
+                <div class="options"><label class="option" for="service-yes"><input type="radio" id="service-yes" name="service" value="yes" required> <span data-t="yes">Yes</span></label><label class="option" for="service-no"><input type="radio" id="service-no" name="service" value="no" required> <span data-t="no">No</span></label></div>
+                <div id="service-type-field" class="type-field" hidden>
+                    <label for="service-type" class="field-label" data-t="type">What type of service business is it?</label>
+                    <select id="service-type" name="service-type" disabled>
+                        <option value="" data-t="choose">Choose a business type</option>
+                        <option value="facilities" data-t="facilities">Facilities</option>
+                        <option value="trades" data-t="trades">Trades</option>
+                        <option value="logistics" data-t="logistics">Logistics</option>
+                        <option value="hospitality" data-t="hospitality">Hospitality</option>
+                        <option value="professional" data-t="professional">Professional services</option>
+                        <option value="other" data-t="other">Other service business</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset id="planning-group" aria-describedby="fit-error">
+                <legend data-t="q3">Are you planning to sell or step back within about 5 years?</legend>
+                <div class="options"><label class="option" for="planning-yes"><input type="radio" id="planning-yes" name="planning" value="yes" required> <span data-t="yes">Yes</span></label><label class="option" for="planning-no"><input type="radio" id="planning-no" name="planning" value="no" required> <span data-t="no">No</span></label></div>
+            </fieldset>
+
+            <button type="submit" id="fit-submit" class="primary" data-t="submit">Continue</button>
+            <p id="fit-privacy" class="small" data-t="privacy">Your answers to these questions stay in your browser and are not sent to anyone.</p>
+        </form>
+
+        <noscript>
+            <p>This form requires JavaScript. Please enable JavaScript or email <a href="mailto:sarka@sarka-ops.com">sarka@sarka-ops.com</a>.</p>
+        </noscript>
+
+        <section id="qualified" class="card" aria-labelledby="qualified-title" hidden>
+            <h2 id="qualified-title" tabindex="-1" data-t="goodTitle">Pay your booking fee</h2>
+            <p data-t="good">20-minute fit call · $500 + GST. After payment, you’ll be directed to choose a time on Calendly. Payments are processed securely by Stripe.</p>
+            <p id="checkout-status" class="checkout-status" role="status" data-t="ready">Ready. You will be redirected to Stripe Checkout.</p>
+            <div id="checkout-form" class="actions">
+                <button id="pay-button" type="button" class="primary" data-t="pay">Pay $500 + GST — continue to Stripe</button>
+                <button type="button" class="secondary edit-answers" data-t="edit">Change my answers</button>
             </div>
-            <p id="checkout-error" class="hidden mt-4 text-sm text-red-600"></p>
-        </div>
+            <p id="checkout-error" class="error checkout-error" role="alert" hidden></p>
+        </section>
 
-        <p class="mt-6 text-xs text-slate-400 leading-relaxed">
-            After payment you’ll be directed to schedule your call. Payments are processed securely by Stripe.
-            <strong class="text-slate-500">All sales are final — no refunds.</strong>
-            See our <a href="/terms.html" class="underline hover:text-slate-600">Terms</a>.
-        </p>
+        <section id="not-qualified" class="card" aria-labelledby="not-qualified-title" hidden>
+            <h2 id="not-qualified-title" tabindex="-1" data-t="badTitle">Thank you for your answers</h2>
+            <p data-t="bad">Based on your answers, this call may not be the right fit for your business at the moment. You’re welcome to read my Insights or follow me on LinkedIn.</p>
+            <div class="actions">
+                <a href="/insights/" class="primary" data-t="insights">Read Insights</a>
+                <a href="https://www.linkedin.com/in/sarka-espinosa" class="secondary" target="_blank" rel="noopener noreferrer"><span data-t="linkedin">Sarka on LinkedIn</span> <span class="sr-only" data-t="newtab">(opens in a new tab)</span></a>
+                <button type="button" class="secondary edit-answers" data-t="edit">Change my answers</button>
+            </div>
+        </section>
+
+        <p class="footer-note"><span data-t="final">All sales are final — no refunds.</span> <a href="/terms.html" data-t="terms">Terms</a></p>
     </main>
 
     <script>
-(function () {
-  const statusEl = document.getElementById('checkout-status');
-  const errorEl = document.getElementById('checkout-error');
-  const payBtn = document.getElementById('pay-button');
-  // Real Strategy Consult price — server allowlists this ID only.
-  const PRICE_ID = 'price_1UE0cAC0E7c7eZEZy3vGcU0D';
+    (function () {
+        const COPY = {
+  "en": {
+    "back": "← Back",
+    "language": "Language",
+    "eyebrow": "FIT CALL",
+    "title": "Book your 20-minute fit call",
+    "intro": "Answer three short questions to see whether this call is the right fit for your business.",
+    "diag": "The booking fee is $500 + GST, credited toward the $3,500 + GST Exit-Ready Diagnostic if you proceed. The Diagnostic is invoiced after the call less the $500, and the Diagnostic is credited toward the Audit.",
+    "currency": "All prices in AUD, excluding GST.",
+    "required": "All questions are required.",
+    "q1": "What is your business’s annual revenue?",
+    "under": "Under $5M AUD",
+    "mid": "$5M–$20M AUD",
+    "high": "$20M–$50M AUD",
+    "top": "$50M+ AUD",
+    "q2": "Is your business a service business?",
+    "type": "What type of service business is it?",
+    "choose": "Choose a business type",
+    "facilities": "Facilities",
+    "trades": "Trades",
+    "logistics": "Logistics",
+    "hospitality": "Hospitality",
+    "professional": "Professional services",
+    "other": "Other service business",
+    "q3": "Are you planning to sell or step back within about 5 years?",
+    "yes": "Yes",
+    "no": "No",
+    "submit": "Continue",
+    "privacy": "Your answers to these questions stay in your browser and are not sent to anyone.",
+    "error": "Please answer every question before continuing.",
+    "goodTitle": "Pay your booking fee",
+    "good": "20-minute fit call · {bookingFee}. After payment, you’ll be directed to choose a time on Calendly. Payments are processed securely by Stripe.",
+    "newtab": "(opens in a new tab)",
+    "badTitle": "Thank you for your answers",
+    "bad": "Based on your answers, this call may not be the right fit for your business at the moment. You’re welcome to read my Insights or follow me on LinkedIn.",
+    "insights": "Read Insights",
+    "linkedin": "Sarka on LinkedIn",
+    "edit": "Change my answers",
+    "nojs": "This form requires JavaScript. Please enable JavaScript or email",
+    "final": "All sales are final — no refunds.",
+    "terms": "Terms",
+    "pay": "Pay {bookingFee} — continue to Stripe",
+    "ready": "Ready. You will be redirected to Stripe Checkout.",
+    "opening": "Opening Stripe Checkout…",
+    "failed": "Payment could not be started.",
+    "errorDefault": "Checkout failed. Please try again.",
+    "unavailableTitle": "Payments are temporarily unavailable",
+    "unavailable": "Stripe checkout is temporarily unavailable. Please email",
+    "unavailableEnd": "and we will confirm next steps."
+  },
+  "es": {
+    "back": "← Volver",
+    "language": "Idioma",
+    "eyebrow": "LLAMADA INICIAL",
+    "title": "Reserve su llamada inicial de 20 minutos",
+    "intro": "Responda a tres preguntas breves para comprobar si esta llamada es adecuada para su empresa.",
+    "diag": "La tarifa de reserva es de $500 + GST y, si continúa, su importe se descuenta del Diagnóstico Exit-Ready de $3,500 + GST. El Diagnóstico se factura después de la llamada, descontando los $500, y su importe se descuenta de la Auditoría.",
+    "currency": "Todos los precios están en AUD, sin GST.",
+    "required": "Todas las preguntas son obligatorias.",
+    "q1": "¿Cuáles son los ingresos anuales de su empresa?",
+    "under": "Menos de $5M AUD",
+    "mid": "$5M–$20M AUD",
+    "high": "$20M–$50M AUD",
+    "top": "$50M+ AUD",
+    "q2": "¿Su empresa es una empresa de servicios?",
+    "type": "¿Qué tipo de empresa de servicios es?",
+    "choose": "Elija un tipo de empresa",
+    "facilities": "Gestión de instalaciones",
+    "trades": "Oficios",
+    "logistics": "Logística",
+    "hospitality": "Hostelería",
+    "professional": "Servicios profesionales",
+    "other": "Otra empresa de servicios",
+    "q3": "¿Tiene previsto vender su empresa o retirarse de su gestión en los próximos 5 años aproximadamente?",
+    "yes": "Sí",
+    "no": "No",
+    "submit": "Continuar",
+    "privacy": "Sus respuestas a estas preguntas permanecen en su navegador y no se envían a nadie.",
+    "error": "Responda a todas las preguntas antes de continuar.",
+    "goodTitle": "Pague su tarifa de reserva",
+    "good": "Llamada inicial de 20 minutos · {bookingFee}. Después del pago, se le dirigirá a Calendly para elegir una hora. Los pagos se procesan de forma segura mediante Stripe.",
+    "newtab": "(se abre en una pestaña nueva)",
+    "badTitle": "Gracias por sus respuestas",
+    "bad": "Según sus respuestas, es posible que esta llamada no sea lo más adecuado para su empresa en este momento. Le invitamos a leer mis artículos o a seguirme en LinkedIn.",
+    "insights": "Leer artículos",
+    "linkedin": "Sarka en LinkedIn",
+    "edit": "Cambiar mis respuestas",
+    "nojs": "Este formulario requiere JavaScript. Active JavaScript o escriba a",
+    "final": "Todas las ventas son definitivas: no se realizan reembolsos.",
+    "terms": "Términos",
+    "pay": "Pagar {bookingFee} — continuar a Stripe",
+    "ready": "Listo. Se le redirigirá a Stripe Checkout.",
+    "opening": "Abriendo Stripe Checkout…",
+    "failed": "No se pudo iniciar el pago.",
+    "errorDefault": "El proceso de pago falló. Inténtelo de nuevo.",
+    "unavailableTitle": "Los pagos no están disponibles temporalmente",
+    "unavailable": "El pago mediante Stripe no está disponible temporalmente. Escriba a",
+    "unavailableEnd": "y le confirmaremos los siguientes pasos."
+  },
+  "fr": {
+    "back": "← Retour",
+    "language": "Langue",
+    "eyebrow": "APPEL INITIAL",
+    "title": "Réservez votre appel initial de 20 minutes",
+    "intro": "Répondez à trois courtes questions pour voir si cet appel convient à votre entreprise.",
+    "diag": "Les frais de réservation sont de $500 + GST et, si vous poursuivez, sont déduits du prix du Diagnostic Exit-Ready à $3,500 + GST. Le Diagnostic est facturé après l’appel, déduction faite des $500, et est déduit du prix de l’Audit.",
+    "currency": "Tous les prix sont en AUD, hors GST.",
+    "required": "Toutes les questions sont obligatoires.",
+    "q1": "Quel est le chiffre d’affaires annuel de votre entreprise ?",
+    "under": "Moins de $5M AUD",
+    "mid": "$5M–$20M AUD",
+    "high": "$20M–$50M AUD",
+    "top": "$50M+ AUD",
+    "q2": "Votre entreprise est-elle une entreprise de services ?",
+    "type": "Quel type d’entreprise de services est-ce ?",
+    "choose": "Choisissez un type d’entreprise",
+    "facilities": "Gestion des installations",
+    "trades": "Métiers techniques",
+    "logistics": "Logistique",
+    "hospitality": "Hôtellerie-restauration",
+    "professional": "Services professionnels",
+    "other": "Autre entreprise de services",
+    "q3": "Prévoyez-vous de vendre votre entreprise ou de prendre du recul d’ici environ 5 ans ?",
+    "yes": "Oui",
+    "no": "Non",
+    "submit": "Continuer",
+    "privacy": "Vos réponses à ces questions restent dans votre navigateur et ne sont envoyées à personne.",
+    "error": "Veuillez répondre à toutes les questions avant de continuer.",
+    "goodTitle": "Réglez vos frais de réservation",
+    "good": "Appel initial de 20 minutes · {bookingFee}. Après le paiement, vous serez redirigé vers Calendly pour choisir un horaire. Les paiements sont traités de manière sécurisée par Stripe.",
+    "newtab": "(s’ouvre dans un nouvel onglet)",
+    "badTitle": "Merci pour vos réponses",
+    "bad": "D’après vos réponses, cet appel ne correspond peut-être pas à votre entreprise pour le moment. N’hésitez pas à lire mes articles ou à me suivre sur LinkedIn.",
+    "insights": "Lire les articles",
+    "linkedin": "Sarka sur LinkedIn",
+    "edit": "Modifier mes réponses",
+    "nojs": "Ce formulaire nécessite JavaScript. Activez JavaScript ou écrivez à",
+    "final": "Toutes les ventes sont définitives — aucun remboursement.",
+    "terms": "Conditions",
+    "pay": "Payer {bookingFee} — continuer vers Stripe",
+    "ready": "Prêt. Vous allez être redirigé vers Stripe Checkout.",
+    "opening": "Ouverture de Stripe Checkout…",
+    "failed": "Le paiement n’a pas pu être lancé.",
+    "errorDefault": "Le paiement a échoué. Veuillez réessayer.",
+    "unavailableTitle": "Les paiements sont temporairement indisponibles",
+    "unavailable": "Le paiement via Stripe est temporairement indisponible. Écrivez à",
+    "unavailableEnd": "et nous vous confirmerons les prochaines étapes."
+  },
+  "cz": {
+    "back": "← Zpět",
+    "language": "Jazyk",
+    "eyebrow": "ÚVODNÍ HOVOR",
+    "title": "Rezervujte si 20minutový úvodní hovor",
+    "intro": "Odpovězte na tři krátké otázky a zjistěte, zda je tento hovor pro vaši firmu vhodný.",
+    "diag": "Rezervační poplatek je $500 + GST a pokud budete pokračovat, odečte se od ceny diagnostiky Exit-Ready za $3,500 + GST. Diagnostika se fakturuje po hovoru po odečtení $500 a její cena se odečte od ceny auditu.",
+    "currency": "Všechny ceny jsou v AUD, bez GST.",
+    "required": "Všechny otázky jsou povinné.",
+    "q1": "Jaké jsou roční tržby vaší firmy?",
+    "under": "Méně než $5M AUD",
+    "mid": "$5M–$20M AUD",
+    "high": "$20M–$50M AUD",
+    "top": "$50M+ AUD",
+    "q2": "Je vaše firma servisní firmou (poskytuje služby)?",
+    "type": "O jaký typ servisní firmy jde?",
+    "choose": "Vyberte typ firmy",
+    "facilities": "Správa budov",
+    "trades": "Řemesla",
+    "logistics": "Logistika",
+    "hospitality": "Pohostinství",
+    "professional": "Profesionální služby",
+    "other": "Jiná servisní firma",
+    "q3": "Plánujete firmu prodat nebo se stáhnout z jejího řízení přibližně do 5 let?",
+    "yes": "Ano",
+    "no": "Ne",
+    "submit": "Pokračovat",
+    "privacy": "Vaše odpovědi na tyto otázky zůstávají ve vašem prohlížeči a nikomu se neodesílají.",
+    "error": "Před pokračováním prosím odpovězte na všechny otázky.",
+    "goodTitle": "Zaplaťte rezervační poplatek",
+    "good": "20minutový úvodní hovor · {bookingFee}. Po zaplacení budete přesměrováni na Calendly, kde si vyberete termín. Platby se bezpečně zpracovávají přes Stripe.",
+    "newtab": "(otevře se na nové kartě)",
+    "badTitle": "Děkujeme za vaše odpovědi",
+    "bad": "Podle vašich odpovědí nemusí být tento hovor pro vaši firmu v současnosti vhodný. Můžete si přečíst mé články nebo mě sledovat na LinkedIn.",
+    "insights": "Číst články",
+    "linkedin": "Sarka na LinkedIn",
+    "edit": "Změnit mé odpovědi",
+    "nojs": "Tento formulář vyžaduje JavaScript. Povolte JavaScript nebo napište na",
+    "final": "Všechny prodeje jsou konečné — bez vrácení peněz.",
+    "terms": "Podmínky",
+    "pay": "Zaplatit {bookingFee} — pokračovat na Stripe",
+    "ready": "Připraveno. Budete přesměrováni na Stripe Checkout.",
+    "opening": "Otevírá se Stripe Checkout…",
+    "failed": "Platbu se nepodařilo zahájit.",
+    "errorDefault": "Platba se nezdařila. Zkuste to prosím znovu.",
+    "unavailableTitle": "Platby jsou dočasně nedostupné",
+    "unavailable": "Platba přes Stripe je dočasně nedostupná. Napište na",
+    "unavailableEnd": "a potvrdíme vám další postup."
+  }
+};;
+        const form = document.getElementById("fit-form");
+        const error = document.getElementById("fit-error");
+        const qualified = document.getElementById("qualified");
+        const notQualified = document.getElementById("not-qualified");
+        const type = document.getElementById("service-type");
+        const typeField = document.getElementById("service-type-field");
+        const langSelect = document.getElementById("book-lang");
+        let lang = "en";
+        let qualifiedVisitor = false;
 
-  statusEl.textContent = 'Ready. You will be redirected to Stripe Checkout.';
+        function selected(name) {
+            const el = form.querySelector('input[name="' + name + '"]:checked');
+            return el ? el.value : "";
+        }
 
-  payBtn.addEventListener('click', async () => {
-    payBtn.disabled = true;
-    statusEl.textContent = 'Opening Stripe Checkout…';
-    errorEl.classList.add('hidden');
+        function setLanguage(value) {
+            lang = Object.prototype.hasOwnProperty.call(COPY, value) ? value : "en";
+            const c = COPY[lang];
+            langSelect.value = lang;
+            document.documentElement.lang = { en: "en-AU", es: "es", fr: "fr", cz: "cs" }[lang];
+            document.querySelectorAll("[data-t]").forEach(el => { el.textContent = bookingFeeText(c[el.getAttribute("data-t")]); });
+            document.title = c.title + " | Sarka Espinosa";
+            document.querySelector('meta[name="description"]').content = c.title + " — Sarka Espinosa. " + bookingFeeText(c.diag);
+            if (!error.hidden) error.textContent = c.error;
+            renderCheckoutError();
+        }
 
-    try {
-      const response = await fetch('/.netlify/functions/create-checkout', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ priceId: PRICE_ID }),
-      });
+        // Existing Stripe checkout wiring. The price ID must be updated together
+        // with the allowlist in netlify/functions/create-checkout.js.
+        const PRICE_ID = "price_1UE0cAC0E7c7eZEZy3vGcU0D";
+        const payBtn = document.getElementById("pay-button");
+        const statusEl = document.getElementById("checkout-status");
+        const checkoutError = document.getElementById("checkout-error");
+        let checkoutIssue = null;
+        let checkoutPending = false;
 
-      const data = await response.json();
-      if (!response.ok || !data.url) {
-        throw new Error(data.error || 'Could not start checkout');
-      }
+        function renderCheckoutError() {
+            checkoutError.replaceChildren();
+            checkoutError.hidden = !checkoutIssue;
+            if (!checkoutIssue) return;
+            const c = COPY[lang];
+            if (checkoutIssue.unavailable) {
+                const strong = document.createElement("strong");
+                strong.textContent = c.unavailableTitle;
+                checkoutError.append(strong, document.createElement("br"), c.unavailable + " ");
+                const link = document.createElement("a");
+                link.href = "mailto:sarka@sarka-ops.com?subject=Fit%20Call";
+                link.textContent = "sarka@sarka-ops.com";
+                link.style.textDecoration = "underline";
+                checkoutError.append(link, " " + c.unavailableEnd);
+            } else {
+                checkoutError.textContent = c.failed + " " + c.errorDefault;
+            }
+        }
 
-      window.location.href = data.url; // Redirects user to Stripe Checkout
-    } catch (err) {
-      console.error(err);
-      const msg = err.message || 'Checkout failed. Please try again.';
-      if (msg.includes('STRIPE_SECRET_KEY')) {
-        document.getElementById('checkout-form').innerHTML =
-          '<div class="rounded-xl border border-amber-200 bg-amber-50 px-5 py-6 text-slate-800">' +
-          '<p class="font-semibold text-slate-900">Payments are being activated</p>' +
-          '<p class="mt-2 text-sm text-slate-600 leading-relaxed">Stripe checkout for the $297 strategy consult is almost ready. In the meantime, email <a class="text-teal-700 font-semibold underline" href="mailto:sarka@sarka-ops.com?subject=Strategy%20Consult%20%24297">sarka@sarka-ops.com</a> with “Strategy Consult” in the subject and we will confirm next steps.</p>' +
-          '</div>';
-        statusEl.textContent = '';
-        return;
-      }
-      errorEl.textContent = msg;
-      errorEl.classList.remove('hidden');
-      statusEl.textContent = 'Payment could not be started.';
-      payBtn.disabled = false;
-    }
-  });
-})();
+        function setStatus(key) {
+            statusEl.setAttribute("data-t", key);
+            statusEl.textContent = COPY[lang][key];
+        }
+
+        function resetCheckout() {
+            qualifiedVisitor = false;
+            checkoutPending = false;
+            checkoutIssue = null;
+            payBtn.disabled = false;
+            setStatus("ready");
+            renderCheckoutError();
+        }
+
+        payBtn.addEventListener("click", async () => {
+            if (!qualifiedVisitor || qualified.hidden || checkoutPending) return;
+            checkoutPending = true;
+            payBtn.disabled = true;
+            setStatus("opening");
+            checkoutIssue = null;
+            renderCheckoutError();
+
+            try {
+                const response = await fetch("/.netlify/functions/create-checkout", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ priceId: PRICE_ID }),
+                });
+                const data = await response.json();
+                if (!response.ok || !data.url) {
+                    throw new Error(data.error || "Checkout failed.");
+                }
+                window.location.href = data.url;
+            } catch (err) {
+                console.error(err);
+                const msg = err.message || "";
+                checkoutIssue = { unavailable: msg.includes("STRIPE_SECRET_KEY") };
+                renderCheckoutError();
+                setStatus("failed");
+                checkoutPending = false;
+                payBtn.disabled = false;
+            }
+        });
+        function clearResult() {
+            qualified.hidden = true;
+            notQualified.hidden = true;
+            resetCheckout();
+        }
+
+        function updateServiceType() {
+            const show = selected("service") === "yes";
+            typeField.hidden = !show;
+            type.disabled = !show;
+            type.required = show;
+            if (!show) type.value = "";
+        }
+
+        form.addEventListener("change", () => {
+            updateServiceType();
+            error.hidden = true;
+            error.textContent = "";
+        });
+
+        form.addEventListener("submit", event => {
+            event.preventDefault();
+            clearResult();
+            const revenue = selected("revenue");
+            const service = selected("service");
+            const planning = selected("planning");
+            let firstInvalid = null;
+            if (!revenue) firstInvalid = form.querySelector("#revenue-group input");
+            if (!service && !firstInvalid) firstInvalid = form.querySelector("#service-group input");
+            if (service === "yes" && !type.value && !firstInvalid) firstInvalid = type;
+            if (!planning && !firstInvalid) firstInvalid = form.querySelector("#planning-group input");
+
+            if (firstInvalid) {
+                error.textContent = COPY[lang].error;
+                error.hidden = false;
+                firstInvalid.focus();
+                return;
+            }
+            error.hidden = true;
+            form.hidden = true;
+
+            const qualifies = ["mid", "high", "top"].includes(revenue) && service === "yes" && planning === "yes";
+            if (qualifies) {
+                // Only the existing Stripe price ID is sent; questionnaire answers stay here.
+                qualifiedVisitor = true;
+                qualified.hidden = false;
+                document.getElementById("qualified-title").focus();
+            } else {
+                notQualified.hidden = false;
+                document.getElementById("not-qualified-title").focus();
+            }
+        });
+
+        document.querySelectorAll(".edit-answers").forEach(button => {
+            button.addEventListener("click", () => {
+                clearResult();
+                form.hidden = false;
+                form.querySelector("input:checked").focus();
+            });
+        });
+
+        window.addEventListener("pageshow", event => {
+            if (event.persisted) {
+                clearResult();
+                form.reset();
+                updateServiceType();
+                form.hidden = false;
+                error.hidden = true;
+            }
+        });
+
+        try { lang = localStorage.getItem("preferredLang") || "en"; } catch (_) { lang = "en"; }
+        setLanguage(lang);
+        langSelect.addEventListener("change", () => {
+            setLanguage(langSelect.value);
+            try { localStorage.setItem("preferredLang", lang); } catch (_) {}
+        });
+    })();
     </script>
 </body>
 </html>

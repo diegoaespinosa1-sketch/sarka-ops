@@ -17,6 +17,15 @@
                 </svg>
             </div>
 
+            <div class="self-end mb-6 text-sm">
+                <label for="thanks-lang" id="thanks-lang-label">Language</label>
+                <select id="thanks-lang" class="ml-2 border border-slate-300 rounded-lg p-2 bg-white">
+                    <option value="en">EN</option>
+                    <option value="es">ES</option>
+                    <option value="fr">FR</option>
+                    <option value="cz">CZ</option>
+                </select>
+            </div>
             <h1 class="text-4xl font-semibold tracking-tight text-slate-900" id="thanks-title">Thank you</h1>
 
             <p class="mt-4 text-xl text-slate-600" id="thanks-body">
@@ -25,15 +34,15 @@
             </p>
 
             <div id="schedule-block" class="hidden mt-10 text-left rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-                <h2 class="text-lg font-semibold text-slate-900">Next: pick your call time</h2>
-                <p class="mt-2 text-sm text-slate-600">Your $297 consult is paid. Choose a time below — or email <a class="text-teal-700 font-medium" href="mailto:sarka@sarka-ops.com">sarka@sarka-ops.com</a> if the calendar doesn’t load.</p>
-                <div class="mt-4 calendly-inline-widget" data-url="https://calendly.com/sarka-sarka-ops/30min" style="min-width:280px;height:520px;"></div>
+                <h2 class="text-lg font-semibold text-slate-900" id="schedule-title">Next: pick your call time</h2>
+                <p class="mt-2 text-sm text-slate-600"><span id="schedule-copy">Your <span data-booking-fee>$500 + GST</span> booking fee is paid. Choose a time for your 20-minute fit call below — or email</span> <a class="text-teal-700 font-medium" href="mailto:sarka@sarka-ops.com">sarka@sarka-ops.com</a> <span id="schedule-fallback">if the calendar doesn’t load.</span></p>
+                <div id="calendly-widget" class="mt-4 calendly-inline-widget" style="min-width:280px;height:520px;"></div>
             </div>
 
             <div class="mt-10">
-                <a href="/"
+                <a href="/" id="thanks-home"
                    class="inline-flex items-center text-sm font-semibold text-teal-700 hover:text-teal-800 transition-colors">
-                    ← Back to homepage
+                    ← Back to home
                 </a>
             </div>
 
@@ -42,15 +51,102 @@
             </div>
         </div>
     </div>
+    <script src="js/booking-fee.js"></script>
     <script>
       (function () {
-        var params = new URLSearchParams(window.location.search);
-        if (params.get('checkout') === 'success') {
-          document.getElementById('thanks-title').textContent = 'Payment received';
-          document.getElementById('thanks-body').innerHTML =
-            'Thank you. Your strategy consult fee is paid and will be credited if we proceed to an engagement.';
-          document.getElementById('schedule-block').classList.remove('hidden');
-          var s = document.createElement('script');
+        // TBD: replace with the 20-min fit-call event
+        const FIT_CALL_CALENDLY_URL = "https://calendly.com/sarka-sarka-ops/30min";
+
+        const COPY = {
+  "en": {
+    "thanks": "Thank you",
+    "contactBody": "Your message has been sent successfully.",
+    "review": "I’ll personally review it and get back to you within 24 hours.",
+    "paidTitle": "Payment received",
+    "paidBody": "Thank you. Your {bookingFee} booking fee is paid. If you proceed, it will be credited toward the $3,500 + GST Exit-Ready Diagnostic. The Diagnostic is invoiced after the call less the {bookingAmount}.",
+    "next": "Next: pick your call time",
+    "choose": "Your {bookingFee} booking fee is paid. Choose a time for your 20-minute fit call below — or email",
+    "ifCalendar": "if the calendar doesn’t load.",
+    "home": "← Back to home",
+    "language": "Language",
+    "frame": "Calendly booking calendar"
+  },
+  "es": {
+    "thanks": "Gracias",
+    "contactBody": "Su mensaje se ha enviado correctamente.",
+    "review": "Lo revisaré personalmente y le responderé en un plazo de 24 horas.",
+    "paidTitle": "Pago recibido",
+    "paidBody": "Gracias. Su tarifa de reserva de {bookingFee} está pagada. Si continúa, se descontará del Diagnóstico Exit-Ready de $3,500 + GST. El Diagnóstico se factura después de la llamada, descontando los {bookingAmount}.",
+    "next": "Siguiente paso: elija la hora de su llamada",
+    "choose": "Su tarifa de reserva de {bookingFee} está pagada. Elija abajo una hora para su llamada inicial de 20 minutos o escriba a",
+    "ifCalendar": "si el calendario no carga.",
+    "home": "← Volver al inicio",
+    "language": "Idioma",
+    "frame": "Calendario de reservas de Calendly"
+  },
+  "fr": {
+    "thanks": "Merci",
+    "contactBody": "Votre message a bien été envoyé.",
+    "review": "Je l’examinerai personnellement et vous répondrai sous 24 heures.",
+    "paidTitle": "Paiement reçu",
+    "paidBody": "Merci. Vos frais de réservation de {bookingFee} sont réglés. Si vous poursuivez, ils seront déduits du Diagnostic Exit-Ready à $3,500 + GST. Le Diagnostic est facturé après l’appel, déduction faite des {bookingAmount}.",
+    "next": "Étape suivante : choisissez l’heure de votre appel",
+    "choose": "Vos frais de réservation de {bookingFee} sont réglés. Choisissez ci-dessous un horaire pour votre appel initial de 20 minutes, ou écrivez à",
+    "ifCalendar": "si le calendrier ne se charge pas.",
+    "home": "← Retour à l’accueil",
+    "language": "Langue",
+    "frame": "Calendrier de réservation Calendly"
+  },
+  "cz": {
+    "thanks": "Děkujeme",
+    "contactBody": "Vaše zpráva byla úspěšně odeslána.",
+    "review": "Osobně ji projdu a odpovím vám do 24 hodin.",
+    "paidTitle": "Platba přijata",
+    "paidBody": "Děkujeme. Váš rezervační poplatek {bookingFee} je zaplacen. Pokud budete pokračovat, odečte se od ceny diagnostiky Exit-Ready za $3,500 + GST. Diagnostika se fakturuje po hovoru po odečtení {bookingAmount}.",
+    "next": "Další krok: vyberte čas hovoru",
+    "choose": "Váš rezervační poplatek {bookingFee} je zaplacen. Vyberte níže čas svého 20minutového úvodního hovoru nebo napište na",
+    "ifCalendar": "pokud se kalendář nenačte.",
+    "home": "← Zpět na úvodní stránku",
+    "language": "Jazyk",
+    "frame": "Rezervační kalendář Calendly"
+  }
+};
+        const params = new URLSearchParams(window.location.search);
+        const paid = params.get('checkout') === 'success';
+        const select = document.getElementById('thanks-lang');
+        const el = id => document.getElementById(id);
+        const text = value => bookingFeeText(value).split('{bookingAmount}').join('$' + BOOKING_FEE_AUD.toLocaleString('en-AU'));
+
+        function setLanguage(lang) {
+          if (!Object.prototype.hasOwnProperty.call(COPY, lang)) lang = 'en';
+          const c = COPY[lang];
+          select.value = lang;
+          document.documentElement.lang = { en: 'en-AU', es: 'es', fr: 'fr', cz: 'cs' }[lang];
+          el('thanks-title').textContent = paid ? c.paidTitle : c.thanks;
+          document.title = el('thanks-title').textContent + ' | Sarka Espinosa';
+          const body = el('thanks-body');
+          body.replaceChildren();
+          if (paid) body.textContent = text(c.paidBody);
+          else body.append(c.contactBody, document.createElement('br'), c.review);
+          el('schedule-title').textContent = c.next;
+          el('schedule-copy').textContent = text(c.choose);
+          el('schedule-fallback').textContent = c.ifCalendar;
+          el('thanks-home').textContent = c.home;
+          el('thanks-lang-label').textContent = c.language;
+        }
+
+        let lang = 'en';
+        try { lang = localStorage.getItem('preferredLang') || 'en'; } catch (_) {}
+        setLanguage(lang);
+        select.addEventListener('change', () => {
+          setLanguage(select.value);
+          try { localStorage.setItem('preferredLang', select.value); } catch (_) {}
+        });
+
+        if (paid) {
+          el('calendly-widget').setAttribute('data-url', FIT_CALL_CALENDLY_URL);
+          el('schedule-block').classList.remove('hidden');
+          const s = document.createElement('script');
           s.src = 'https://assets.calendly.com/assets/external/widget.js';
           s.async = true;
           document.body.appendChild(s);
